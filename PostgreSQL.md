@@ -1,5 +1,5 @@
 # SEARCH_PATH
 
-```postgres
+```sql
 ALTER ROLE "mon-utilisateur" set SEARCH_PATH = "$user", "mon-schema", public;
 ```
