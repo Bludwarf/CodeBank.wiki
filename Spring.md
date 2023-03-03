@@ -13,3 +13,8 @@ RAF :
 - [ ] on a que l'URL de mémoire, ajouter un exemple 
 - [ ] l'une des deux propriétés n'a aucun effet, la supprimer dans ce cas
 - [ ] sensible à la casse ?
+
+# Authent
+
+Méthode qui ajoute l'authent quand on utilise un WebClient : org.springframework.security.oauth2.client.AuthorizedClientServiceReactiveOAuth2AuthorizedClientManager#createAuthorizationContext
+
