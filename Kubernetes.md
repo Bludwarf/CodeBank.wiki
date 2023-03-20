@@ -2,6 +2,12 @@
 
 Exemple avec solr :
 
+1. On déclare un initContainer Kubernetes
+2. On y monte un dossier contenant les fichiers sources à partir d'une ConfigMap
+3. On y monte un dossier cible à partir d'un volume emptyDir
+4. On copie les fichiers sources vers la cible
+5. On monte le dossier cible dans le container final
+
 ```yaml
   template:
     spec:
