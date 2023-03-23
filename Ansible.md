@@ -2,6 +2,6 @@
 
 Lister les modules disponibles :
 
-```shell
+```sh
 ansible-doc -l
 ```
