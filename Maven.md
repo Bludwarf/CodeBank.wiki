@@ -10,8 +10,16 @@ Compiler uniquement certains projets :
 mvn compile --projects "projet1,projet2" --also-make --also-make-dependents
 ```
 
-Lancer les tests sans relancer la compilation : 
+Tester sans recompiler : 
 
 ```sh
 mvn test -Dmaven.source.skip=true -Dmaven.main.skip
 ```
+
+Packager sans tester : 
+
+```sh
+mvn package -Dmaven.test.skip=true
+```
+
+
