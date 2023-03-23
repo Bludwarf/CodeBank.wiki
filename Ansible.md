@@ -1,6 +1,6 @@
 # Loop
 
-Exécuter des tâches à partir d'une liste d'éléments.
+Exécuter des tâches à partir d'une liste d'éléments :
 
 ```yaml
 - name: Nom du block (block) # invisible dans les logs Ansible
