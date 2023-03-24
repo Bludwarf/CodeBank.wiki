@@ -1,3 +1,14 @@
+# Connexion à un pod
+
+```sh
+function execpod() {
+  local appname=$1
+  local podname=$(kubectl get pods | grep "$appname" | grep -oE '^\S+')
+  echo "Pod name : $podname"
+  kubectl exec -it "$podname" -- bash
+}
+```
+
 # Gestion des permissions
 
 Exemple avec solr :
