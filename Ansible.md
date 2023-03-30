@@ -12,7 +12,8 @@ Exécuter des tâches à partir d'une liste d'éléments :
         - task1
         - task2
       vars:
-        - task_name: "{{item}}" # task_name est un exemple, mais item doit correspondre à loop_var
+        task:
+          name: "{{item}}" # task.name est un exemple, mais item doit correspondre à loop_var
       include_tasks: other_tasks.yml
 ```
 
