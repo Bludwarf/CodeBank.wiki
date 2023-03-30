@@ -6,7 +6,6 @@ Exécuter des tâches à partir d'une liste d'éléments :
 - name: Nom du block (block) # invisible dans les logs Ansible
   block:
     - name: Nom du block # visible dans les logs Ansible
-      include_tasks: other_tasks.yml
       loop_control:
         loop_var: item
       with_items:
@@ -14,6 +13,7 @@ Exécuter des tâches à partir d'une liste d'éléments :
         - task2
       vars:
         - task_name: "{{item}}" # task_name est un exemple, mais item doit correspondre à loop_var
+      include_tasks: other_tasks.yml
 ```
 
 # Modules
