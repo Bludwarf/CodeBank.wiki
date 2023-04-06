@@ -79,3 +79,25 @@ Il semble que la seule méthode qui fonctionne est de passer par la variable d'e
 ```sh
 export MAVEN_OPTS="-Duser.language=fr -Duser.country=FR -Duser.variant=FR -Dfile.encoding=UTF-8"
 ```
+
+Pour les tests lancés par maven (surefire), modifier le pom.xml ainsi :
+
+```xml
+<project>
+    <build>
+        <pluginManagement>
+            <plugins>
+                <!-- Configuration des tests lancés par maven -->
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <configuration>
+                        <argLine>-Duser.language=fr -Duser.region=FR</argLine>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+</project>
+
+```
