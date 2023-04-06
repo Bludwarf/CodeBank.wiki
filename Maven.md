@@ -71,3 +71,11 @@ Si on souhaite ajouter un paramètre (notamment `-parameters` qui conserve le no
     </build>
 </project>
 ```
+
+# Langue utilisée
+
+Il semble que la seule méthode qui fonctionne est de passer par la variable d'environnement : 
+
+```sh
+export MAVEN_OPTS="-Duser.language=fr -Duser.country=FR -Duser.variant=FR -Dfile.encoding=UTF-8"
+```
