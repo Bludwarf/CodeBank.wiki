@@ -26,4 +26,25 @@ Packager sans tester :
 -Dmaven.test.skip=true
 ```
 
+Si on souhaite ajouter un paramètre (notamment `-parameters` qui conserve le nom des paramètres dans les .class compilés) : 
 
+
+```xml
+<project>
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <configuration>
+                        <compilerArgs>
+                            <arg>-parameters</arg>
+                        </compilerArgs>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+</project>
+```
