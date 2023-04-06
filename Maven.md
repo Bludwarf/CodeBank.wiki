@@ -2,6 +2,29 @@
 
 Cf [gist](https://gist.github.com/Bludwarf/bf61244c7f691d164a9e8d6dd1c94c34)
 
+# Préciser la version de Java
+
+Dans le pom.xml (si le projet utilise `spring-boot-starter-parent` les propriétés `maven.compiler.*` sont déjà définies) :
+
+```xml
+<project>
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <configuration>
+                        <source>${maven.compiler.source}</source>
+                        <target>${maven.compiler.target}</target>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+</project>
+```
+
 # Options de compilation
 
 Options à ajouter après un goal, par exemple `mvn compile`.
