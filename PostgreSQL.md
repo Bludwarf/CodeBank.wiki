@@ -80,6 +80,14 @@ Lien : https://www.postgresql.org/docs/9.3/functions-window.html
 -- Sinon                  : le résultat en prenant toute la partition
 ```
 
+Pour déclarer une fenêtre :
+
+```sql
+SELECT count(1) OVER w,
+FROM table_name
+WINDOW w AS (PARTITION BY c1 ORDER BY c2);
+```
+
 # NOT EXISTS
 
 ```sql
