@@ -9,5 +9,3 @@ Résultat final :
 ```
 
 Exemple : https://github.com/Bludwarf/CodeBank/tree/master/Angular/ControlValueAccessor
-
-Source : https://medium.com/angular-in-depth/dont-reinvent-the-wheel-when-implementing-controlvalueaccessor-a0ed4ad0fafd
