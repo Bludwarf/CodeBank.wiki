@@ -1,3 +1,1 @@
-* [PostgreSQL](PostgreSQL)
-* [Shell](Shell)
-* [Spring](Spring)
+Pour accéder aux pages, utiliser le menu latéral à droite.
