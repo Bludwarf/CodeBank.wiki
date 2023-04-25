@@ -74,3 +74,5 @@ export class SlideToggleComponent implements ControlValueAccessor {
 }
 
 ```
+
+Source : https://medium.com/angular-in-depth/dont-reinvent-the-wheel-when-implementing-controlvalueaccessor-a0ed4ad0fafd
