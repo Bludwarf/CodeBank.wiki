@@ -1,4 +1,4 @@
-# formControl
+# ControlValueAccessor
 
 Composant personnalisé avec gestion du formControl simple : https://medium.com/angular-in-depth/dont-reinvent-the-wheel-when-implementing-controlvalueaccessor-a0ed4ad0fafd
 
