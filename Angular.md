@@ -14,7 +14,7 @@ Exemple : https://github.com/Bludwarf/CodeBank/tree/master/Angular/ControlValueA
 
 Détection à l'intérieur d'une propriété (comme un *array* ou un *object*) avec `KeyValueDiffers` : https://stackoverflow.com/a/46330816/1655155.
 
-Pour les *MatTableDataSource*, on peut utiliser cette technique : https://stackoverflow.com/a/49224747/1655155.
+Ensuite pour rafraichir les *MatTableDataSource*, on peut utiliser cette technique : https://stackoverflow.com/a/49224747/1655155.
 
 # Pagination
 
