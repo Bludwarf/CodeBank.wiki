@@ -10,6 +10,10 @@ Résultat final :
 
 Exemple : https://github.com/Bludwarf/CodeBank/tree/master/Angular/ControlValueAccessor
 
+# KeyValueDiffers
+
+Détection de modifications à l'intérieur d'une propriété (comme un `array` ou un `object`) : https://stackoverflow.com/a/46330816/1655155.
+
 # Pagination
 
 Récupérer tous les éléments de toutes les pages d'une API : [PageResultUtils](https://github.com/sigrennesmetropole/rudi_portal/blob/main/rudi-application/rudi-application-front-office/angular-project/src/app/shared/utils/page-result-utils.ts)
