@@ -16,6 +16,8 @@ Détection à l'intérieur d'une propriété (comme un *array* ou un *object*) a
 
 Ensuite pour rafraichir les *MatTableDataSource*, on peut utiliser cette technique : https://stackoverflow.com/a/49224747/1655155.
 
+Exemple : https://gist.github.com/Bludwarf/1334767e0124f78141f42dfa60e530c8.
+
 # Pagination
 
 Récupérer tous les éléments de toutes les pages d'une API : [PageResultUtils](https://github.com/sigrennesmetropole/rudi_portal/blob/main/rudi-application/rudi-application-front-office/angular-project/src/app/shared/utils/page-result-utils.ts)
