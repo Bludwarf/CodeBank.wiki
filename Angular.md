@@ -18,7 +18,7 @@ Ensuite pour rafraichir les *MatTableDataSource*, on peut utiliser cette techniq
 
 Exemple : https://gist.github.com/Bludwarf/1334767e0124f78141f42dfa60e530c8.
 
-Alternative : utiliser uniquement des objets non mutables (comme un [ReadonlyArray](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-4.html#a-new-syntax-for-readonlyarray)), pour forcer la création de nouvelle instance.
+Alternative : utiliser uniquement des objets non mutables (comme un [ReadonlyArray](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-4.html#a-new-syntax-for-readonlyarray)), pour forcer la création d'une nouvelle instance.
 
 # Pagination
 
