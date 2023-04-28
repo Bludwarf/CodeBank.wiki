@@ -25,7 +25,7 @@ ControlValueAccessor : si on veut détecter une modification sur un control, il 
 ```typescript
 const control = this.formGroup.controls.myControl;
 control.setValue(newValue);
-control.markAsDirty();
+control.markAsDirty(); // Pour marquer le formulaire comme modifié par l'utilisateur
 ```
 
 # Pagination
