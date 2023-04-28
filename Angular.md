@@ -20,6 +20,12 @@ Exemple : https://gist.github.com/Bludwarf/1334767e0124f78141f42dfa60e530c8.
 
 Alternative : utiliser uniquement des objets non mutables (comme un [ReadonlyArray](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-4.html#a-new-syntax-for-readonlyarray)), pour forcer la création d'une nouvelle instance.
 
+ControlValueAccessor : si on veut détecter une modification sur un control, il ne faut pas affecter directement la valeur du control mais faire appel à la méthode setValue. Exemple :
+
+```typescript
+this.formGroup.controls.myControl.setValue(newValue);
+```
+
 # Pagination
 
 Récupérer tous les éléments de toutes les pages d'une API : [PageResultUtils](https://github.com/sigrennesmetropole/rudi_portal/blob/main/rudi-application/rudi-application-front-office/angular-project/src/app/shared/utils/page-result-utils.ts)
