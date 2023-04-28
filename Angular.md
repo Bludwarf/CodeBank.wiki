@@ -23,7 +23,9 @@ Alternative : utiliser uniquement des objets non mutables (comme un [ReadonlyArr
 ControlValueAccessor : si on veut détecter une modification sur un control, il ne faut pas affecter directement la valeur du control mais faire appel à la méthode setValue. Exemple :
 
 ```typescript
-this.formGroup.controls.myControl.setValue(newValue);
+const control = this.formGroup.controls.myControl;
+control.setValue(newValue);
+control.markAsDirty();
 ```
 
 # Pagination
