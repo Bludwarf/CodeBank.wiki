@@ -15,3 +15,7 @@ Plus d'infos sur les inspections scriptées : https://ijnspector.wordpress.com/2
 # Build IntelliJ vs Build Maven
 
 IntelliJ ajoute par défaut l'option de compilation Java `-parameters`. Si on veut l'ajouter côté Maven, il faut l'ajouter dans le pom.xml comme indiqué ici : https://github.com/Bludwarf/CodeBank/wiki/Maven#options-de-compilation
+
+# Résolution de conflits
+
+![Commit nodes](https://raw.githubusercontent.com/Bludwarf/CodeBank/master/doc/intellij-resolve-conflicts.svg)
