@@ -22,4 +22,4 @@ Lorsque des conflits apparaissent quand on _rebase_ un _fixup commit_, voici com
 
 ![Commit nodes](https://raw.githubusercontent.com/Bludwarf/CodeBank/master/doc/intellij-resolve-conflicts.svg)
 
-Dans ce cas, on peut tester la baguette magique puis résoudre tous les conflits restants en utilisant le côté droit *Already rebased commits* à la place du côté gauche *Rebasing commit*.
+Dans ce cas, on peut tester la baguette magique puis résoudre tous les conflits restants en utilisant le côté droit *Already rebased commits* à la place du côté gauche *Rebasing commit* puis en ajoutant les modifs réelles du côté gauche (on peut faire un diff entre *Left* et *Base* pour les retrouver).
