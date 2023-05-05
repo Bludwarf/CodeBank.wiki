@@ -21,3 +21,5 @@ IntelliJ ajoute par défaut l'option de compilation Java `-parameters`. Si on ve
 Lorsque des conflits apparaissent quand on _rebase_ un _fixup commit_, voici comment IntelliJ identifie chaque commit dans sa fenêtre de résolution des conflits :
 
 ![Commit nodes](https://raw.githubusercontent.com/Bludwarf/CodeBank/master/doc/intellij-resolve-conflicts.svg)
+
+Dans ce cas, on peut tester la baguette magique puis résoudre tous les conflits restants en utilisant le côté droit *Already rebased commits* à la place du côté gauche *Rebasing commit*.
