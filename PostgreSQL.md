@@ -19,6 +19,15 @@ SELECT *
 FROM temp;
 ```
 
+# INSERT + SELECT
+
+```sql
+INSERT INTO items_ver(item_id, item_group, name)
+SELECT *
+FROM items
+WHERE item_id = 2;
+```
+
 # DELETE + JOIN
 
 ```sql
