@@ -20,6 +20,37 @@ Héritage :
 
 **Attention** : Il faut bien écrire `default_rules` et pas `default-rules` qui ne fonctionne pas.
 
+Voir l'alternative par composition plutôt que par héritage ci-dessous.
+
+## Réutilisation de règles de base
+
+Règles de base : 
+
+```yml
+.rules:
+  - &rule_only_merge_request
+    if: $CI_PIPELINE_SOURCE == "merge_request_event"
+  - &rule_only_develop
+    if: $CI_COMMIT_BRANCH == "develop"
+  - &rule_only_releases
+    if: $CI_COMMIT_BRANCH =~ /^release//i
+  - &rule_only_tags
+    if: $CI_COMMIT_TAG
+  - &rule_except_tags
+    if: $CI_COMMIT_TAG == ""
+```
+
+Réutilisation :
+
+```yml
+workflow:
+  rules:
+    - *rule_only_merge_request
+    - *rule_only_develop
+    - *rule_only_releases
+    - *rule_only_tags
+```
+
 ## changes
 
 ```yml
