@@ -37,7 +37,7 @@ Règles de base :
   - &rule_only_tags
     if: $CI_COMMIT_TAG
   - &rule_except_tags
-    if: $CI_COMMIT_TAG == ""
+    if: $CI_COMMIT_TAG == null
 ```
 
 Réutilisation :
