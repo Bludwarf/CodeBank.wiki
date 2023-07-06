@@ -30,11 +30,22 @@ WHERE item_id = 2;
 
 # DELETE + JOIN
 
+Avec une table :
+
 ```sql
 DELETE 
 FROM deleted_table D
 USING joined_table J
-WHERE D.m_product_id = J.m_product_id;
+WHERE D.j_id = J.id;
+```
+
+Avec deux tables :
+
+```sql
+DELETE 
+FROM deleted_table D
+USING joined_table J, joined_table2 J2
+WHERE D.j_id = J.id AND D.j2_id = J2.id;
 ```
 
 # UPDATE + JOIN
