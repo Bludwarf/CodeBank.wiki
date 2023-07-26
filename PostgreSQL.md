@@ -121,3 +121,17 @@ WHERE NOT EXISTS (
 	WHERE garder.id = retirer.id
 )
 ```
+
+# Permissions, droits
+
+```sql
+GRANT SELECT, UPDATE, DELETE, INSERT
+    ON ALL TABLES
+    IN SCHEMA :schema
+    TO :user;
+ALTER DEFAULT PRIVILEGES
+    IN SCHEMA :schema
+    GRANT SELECT, UPDATE, DELETE, INSERT
+    ON TABLES
+    TO :user;
+```
