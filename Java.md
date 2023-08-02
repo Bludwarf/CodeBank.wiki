@@ -4,7 +4,7 @@ Pour ajouter un certificat dans un trustStore : https://gist.github.com/Bludwarf
 
 # Utiliser un trust store déporté
 
-Lancer le programme Java est les paramètres JVM suivants :
+Lancer le programme Java avec les paramètres JVM suivants :
 
 ```shell
 -Djavax.net.ssl.trustStore=C:\Java\truststore.jks
