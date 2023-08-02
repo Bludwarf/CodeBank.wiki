@@ -7,6 +7,6 @@ Pour ajouter un certificat dans un trustStore : https://gist.github.com/Bludwarf
 Lancer le programme Java est les paramètres JVM suivants :
 
 ```shell
--Djavax.net.ssl.trustStore=C:\Java\trustStore.jks
+-Djavax.net.ssl.trustStore=C:\Java\truststore.jks
 -Djavax.net.ssl.trustStorePassword=changeit
 ```
