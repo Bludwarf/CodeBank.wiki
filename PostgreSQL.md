@@ -135,3 +135,11 @@ ALTER DEFAULT PRIVILEGES
     ON TABLES
     TO :user;
 ```
+
+# WHERE avec dates
+
+```sql
+SELECT *
+FROM table
+WHERE date <@ '[2023-08-10, 2023-08-18]'::daterange
+```
