@@ -143,3 +143,5 @@ SELECT *
 FROM table
 WHERE date <@ '[2023-08-10, 2023-08-18]'::daterange
 ```
+
+[Opérateurs](https://www.postgresql.org/docs/9.2/functions-range.html#RANGE-OPERATORS-TABLE), [rangetypes](https://www.postgresql.org/docs/9.2/rangetypes.html).
