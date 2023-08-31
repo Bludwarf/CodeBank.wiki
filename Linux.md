@@ -9,5 +9,5 @@ groupadd <groupe>
 Ajouter un utilisateur :
 
 ```shell
-sudo usermod -a -G <utilisateur> <groupe>
+sudo usermod -g <groupe> <utilisateur>
 ```
