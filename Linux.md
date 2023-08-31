@@ -9,5 +9,5 @@ groupadd <groupe>
 Ajouter un utilisateur :
 
 ```shell
-sudo usermod --gid <groupe> <utilisateur>
+useradd --gid <groupe> <utilisateur>
 ```
