@@ -11,3 +11,9 @@ Ajouter un utilisateur :
 ```shell
 useradd --gid <groupe> <utilisateur>
 ```
+
+Ajouter un groupe à utilisateur :
+
+```shell
+usermod --gid <groupe> <utilisateur>
+```
