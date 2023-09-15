@@ -145,3 +145,20 @@ WHERE date <@ '[2023-08-10, 2023-08-18]'::daterange
 ```
 
 [Opérateurs](https://www.postgresql.org/docs/9.2/functions-range.html#RANGE-OPERATORS-TABLE), [rangetypes](https://www.postgresql.org/docs/9.2/rangetypes.html).
+
+# Connexions clientes
+
+Afficher toutes les connexions actuelles sur la BDD :
+
+```sql
+SELECT *
+FROM pg_stat_activity
+```
+
+Supprimer des connexions :
+
+```sql
+SELECT PG_TERMINATE_BACKEND(pid)
+FROM pg_stat_activity
+WHERE pid IN (...)
+```
