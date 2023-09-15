@@ -148,6 +148,12 @@ WHERE date <@ '[2023-08-10, 2023-08-18]'::daterange
 
 # Connexions clientes
 
+Afficher le nombre maximum de connexion autorisées :
+
+```sql
+SHOW max_connections
+```
+
 Afficher toutes les connexions actuelles sur la BDD :
 
 ```sql
