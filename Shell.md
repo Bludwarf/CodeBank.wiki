@@ -27,7 +27,7 @@ Dernière ligne d'un fichier
 tail -n 1 file.txt
 ```
 
-# Ajouter une commande si elle n'existe pas
+# Installation de package pour une commande
 
 Exemple : si on ne trouve pas la commande `envsubst`, on installe le package `gettext-base` :
 
