@@ -26,3 +26,11 @@ Dernière ligne d'un fichier
 ```sh
 tail -n 1 file.txt
 ```
+
+# Ajouter une commande si elle n'existe pas
+
+Exemple : si on ne trouve pas la commande `envsubst`, on installe le package `gettext-base` :
+
+```sh
+which envsubst || (apt-get update -y && apt-get install gettext-base -y)
+```
