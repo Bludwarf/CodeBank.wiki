@@ -29,8 +29,14 @@ tail -n 1 file.txt
 
 # Installation de package
 
-Installer le package `gettext-base`, si on ne trouve pas la commande `envsubst` :
+Installer le package `gettext`, si on ne trouve pas la commande `envsubst` :
 
 ```sh
-which envsubst || (apt-get update -y && apt-get install gettext-base -y)
+which envsubst || (apt-get update -y && apt-get install gettext -y)
+```
+
+Pour Alpine :
+
+```sh
+which envsubst || (apk update && apk add gettext)
 ```
