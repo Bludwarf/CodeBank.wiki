@@ -36,3 +36,23 @@ Lister les modules disponibles :
 ```sh
 ansible-doc -l
 ```
+
+# Activer un site Apache
+
+```yaml
+  tasks:
+    - name: Activation du site Apache
+      shell: a2ensite {{APACHE_CONF}}
+      register: a2ensite_result
+      # Valeurs possibles renvoyées dans a2ensite_result.stdout :
+      # - Site [***] already enabled
+      # - Enabling site [***].\\nTo activate the new configuration, you need to run:\\n  systemctl reload apache2
+      changed_when: "'reload' in a2ensite_result.stdout"
+      notify: Rechargement Apache
+
+  handlers:
+    - name: Rechargement Apache
+      service:
+        name: apache2
+        state: reloaded
+```
