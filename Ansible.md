@@ -14,7 +14,15 @@ nom-bidon-1 ansible_host=nom-de-machine
 nom-bidon-2 ansible_host=nom-de-machine
 ```
 
-## Variable d'environnement et valeur par défaut
+## Initialisation
+
+Depuis une variable d'environnement, avec valeur par défaut :
+
+```yaml
+VARIABLE_AVEC_VALEUR_PAR_DEFAUT: "{{ lookup('ansible.builtin.env', 'VARIABLE_D_ENVIRONNEMENT', default=VARIABLE_CONTENANT_LA_VALEUR_PAR_DEFAUT) }}"
+```
+
+Idem avec la valeur par défaut préfixée :
 
 ```yaml
 VARIABLE_AVEC_VALEUR_PAR_DEFAUT: "{{ lookup('ansible.builtin.env', 'VARIABLE_D_ENVIRONNEMENT', default='PREFIXE_VALEUR_PAR_DEFAUT'+VARIABLE_CONTENANT_LA_VALEUR_PAR_DEFAUT) }}"
