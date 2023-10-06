@@ -1,5 +1,7 @@
 # Variables
 
+## Nommage
+
 Éviter d'utiliser des objets YAML pour les variables, car en cas de surcharge d'une seule propriété d'un objet, toutes les autres propriétés sont vidées.
 
 Les variables de groupe s'appliquent pour tous les groupes dont fait partie la machine. Si on souhaite appliquer un seul groupe, il faut affecter un faux nom de machine dans le fichier hosts.ini :
@@ -10,6 +12,12 @@ nom-bidon-1 ansible_host=nom-de-machine
 
 [nom-du-groupe-2]
 nom-bidon-2 ansible_host=nom-de-machine
+```
+
+## Variable d'environnement et valeur par défaut
+
+```yaml
+VARIABLE_AVEC_VALEUR_PAR_DEFAUT: "{{ lookup('ansible.builtin.env', 'VARIABLE_D_ENVIRONNEMENT', default='PREFIXE_VALEUR_PAR_DEFAUT'+VARIABLE_CONTENANT_LA_VALEUR_PAR_DEFAUT) }}"
 ```
 
 # Loop
