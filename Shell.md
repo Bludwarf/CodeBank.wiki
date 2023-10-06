@@ -27,9 +27,9 @@ Dernière ligne d'un fichier
 tail -n 1 file.txt
 ```
 
-# Installation de package pour une commande
+# Installation de package
 
-Exemple : si on ne trouve pas la commande `envsubst`, on installe le package `gettext-base` :
+Installer le package `gettext-base`, si on ne trouve pas la commande `envsubst` :
 
 ```sh
 which envsubst || (apt-get update -y && apt-get install gettext-base -y)
