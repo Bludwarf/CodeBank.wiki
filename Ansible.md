@@ -37,6 +37,15 @@ Lister les modules disponibles :
 ansible-doc -l
 ```
 
+# DEBUG
+
+```yaml
+    - name: DEBUG
+      debug:
+        msg: une_variable = {{ une_variable }}
+      when: une_variable is defined
+```
+
 # Activer un site Apache
 
 ```yaml
