@@ -8,10 +8,10 @@ Les variables de groupe s'appliquent pour tous les groupes dont fait partie la m
 
 ```ini
 [nom-du-groupe-1]
-nom-bidon-1 ansible_host=nom-de-machine
+nom-de-machine-nom-bidon-1 ansible_host=nom-de-machine
 
 [nom-du-groupe-2]
-nom-bidon-2 ansible_host=nom-de-machine
+nom-de-machine-nom-bidon-2 ansible_host=nom-de-machine
 ```
 
 ## Initialisation
