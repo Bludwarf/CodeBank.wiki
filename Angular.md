@@ -40,6 +40,12 @@ On peut utiliser un attribut booléen sous cette forme dans le template :
 <app-component monAttribut></app-component>
 ```
 
+Ce qui est équivalent à :
+
+```html
+<app-component [monAttribut]="true"></app-component>
+```
+
 Dans ce cas, l'attribut a pour valeur la chaîne vide. Cela se traduit comme suit dans le composant :
 
 ```ts
