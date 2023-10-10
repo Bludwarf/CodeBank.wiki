@@ -31,3 +31,25 @@ control.markAsDirty(); // Pour marquer le formulaire comme modifié par l'utilis
 # Pagination
 
 Récupérer tous les éléments de toutes les pages d'une API : [PageResultUtils](https://github.com/sigrennesmetropole/rudi_portal/blob/main/rudi-application/rudi-application-front-office/angular-project/src/app/shared/utils/page-result-utils.ts)
+
+# Attribut booléen
+
+On peut utiliser un attribut booléen sous cette forme dans le template :
+
+```html
+<app-component monAttribut></app-component>
+```
+
+Dans ce cas, l'attribut a pour valeur la chaîne vide. Cela se traduit comme suit dans le composant :
+
+```ts
+    private monAttributBoolean = false;
+
+    @Input() set monAttribut(value: boolean|string) {
+        this.monAttributBoolean = value === '' || !!value;
+    }
+
+    get monAttribut(): boolean {
+        return this.monAttribut;
+    }
+```
