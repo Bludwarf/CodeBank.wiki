@@ -2,6 +2,10 @@
 
 Cf [gist](https://gist.github.com/Bludwarf/bf61244c7f691d164a9e8d6dd1c94c34)
 
+# Phases
+
+Cf. [documentation](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#default-lifecycle)
+
 # Préciser la version de Java
 
 Dans le pom.xml (si le projet utilise `spring-boot-starter-parent` les propriétés `maven.compiler.*` sont déjà définies) :
