@@ -66,6 +66,9 @@ Dans un playbook :
       debug:
         msg: une_variable = {{ une_variable }}
       when: une_variable is defined
+    - debug: var=inventory_hostname
+    - debug: var=ansible_hostname
+    - debug: var=hostvars
 ```
 
 # Activer un site Apache
