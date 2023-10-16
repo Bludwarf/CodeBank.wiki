@@ -67,7 +67,7 @@ Dans un playbook :
         msg: une_variable = {{ une_variable }}
       when: une_variable is defined
     - debug: var=inventory_hostname
-    - debug: var=ansible_hostname
+    - debug: var=ansible_host
     - debug: var=hostvars
 ```
 
