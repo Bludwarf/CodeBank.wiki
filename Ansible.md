@@ -55,6 +55,10 @@ ansible-doc -l
 
 # DEBUG
 
+En ligne : http://jinja.quantprogramming.com/
+
+Dans un playbook :
+
 ```yaml
     - name: DEBUG
       debug:
