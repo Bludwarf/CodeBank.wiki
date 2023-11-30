@@ -18,3 +18,10 @@ RAF :
 
 Méthode qui ajoute l'authent quand on utilise un WebClient : org.springframework.security.oauth2.client.AuthorizedClientServiceReactiveOAuth2AuthorizedClientManager#createAuthorizationContext
 
+# Transactions
+
+![tx](https://docs.spring.io/spring-framework/reference/_images/tx.png)
+
+[Source](https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/tx-decl-explained.html)
+
+
