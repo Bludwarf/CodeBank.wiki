@@ -24,4 +24,8 @@ Méthode qui ajoute l'authent quand on utilise un WebClient : org.springframewor
 
 [Source](https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/tx-decl-explained.html)
 
+Pour afficher le statut de la transaction courante liée au @Transactional :
 
+```java
+TransactionAspectSupport.currentTransactionStatus()
+```
