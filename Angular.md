@@ -62,6 +62,8 @@ Dans ce cas, l'attribut a pour valeur la chaîne vide. Cela se traduit comme sui
 
 # ExpressionChangedAfterItHasBeenCheckedError
 
+[Article](https://angularindepth.com/posts/1001/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error)
+
 ## @ViewChildren
 
 Quand un composant parent se base sur ses enfants pour calculer ses propriétés, on peut empêcher l'erreur en déclenchant manuellement la détection de changements, juste après l'initialisation des enfants annotés @@ViewChildren.
