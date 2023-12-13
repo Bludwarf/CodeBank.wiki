@@ -66,6 +66,23 @@ Dans ce cas, l'attribut a pour valeur la chaîne vide. Cela se traduit comme sui
 
 ## @ViewChildren
 
+Exemple de code :
+
+```typescript
+export class ParentComponent {
+    @ViewChildren(ChildComponent)
+    children: QueryList<ChildComponent>;
+}
+```
+
+```html
+<app-other-component [otherProperty]="children.length" />
+```
+
+L'erreur apparaît parce que la valeur de `otherProperty` change, puisque'au 1er cycle `children` n'est pas encore initialisé, alors qu'au 2e cycle, elle l'est.
+
+### Solution avec `ngAfterViewInit`
+
 Quand un composant parent se base sur ses enfants pour calculer ses propriétés, on peut empêcher l'erreur en déclenchant manuellement la détection de changements, juste après l'initialisation des enfants annotés @ViewChildren.
 
 Exemple :
@@ -82,3 +99,27 @@ export class ParentComponent implements AfterViewInit {
 
 }
 ```
+
+C'est une des solutions possibles détaillées dans l'article, mais indiquée comme problématique (cf. avant dernière section de l'article).
+
+### Solution avec `OnPush`
+
+[Source](https://stackoverflow.com/questions/56658477/expressionchangedafterithasbeencheckederror-with-viewchildren)
+
+```typescript
+@Component({
+    changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class ParentComponent implements AfterContentChecked {
+
+    @ViewChildren(ChildComponent)
+    children: QueryList<ChildComponent>;
+
+    ngAfterContentChecked(): void {
+        this.changeDetectorRef.markForCheck();
+    }
+
+}
+```
+
+Solution acceptable ?
