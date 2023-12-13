@@ -62,13 +62,7 @@ Dans ce cas, l'attribut a pour valeur la chaîne vide. Cela se traduit comme sui
 
 # ExpressionChangedAfterItHasBeenCheckedError
 
-[Article](https://angularindepth.com/posts/1001/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error)
-
-Cet article distingue 3 scénario où l'erreur se produit :
-
-1. Service partagé
-2. Diffusion d'évènement synchrones
-3. Instanciation dynamique de composant
+[Article détaillé](https://angularindepth.com/posts/1001/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error)
 
 ## @ViewChildren
 
