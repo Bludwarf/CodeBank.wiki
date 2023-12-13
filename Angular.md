@@ -105,6 +105,7 @@ C'est une des solutions possibles détaillées dans l'article, mais indiquée co
 ### Solution avec `OnPush`
 
 [Source](https://stackoverflow.com/questions/56658477/expressionchangedafterithasbeencheckederror-with-viewchildren)
+[Doc](https://angular.fr/lifecycle/onpush.html)
 
 ```typescript
 @Component({
