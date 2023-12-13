@@ -123,4 +123,20 @@ export class ParentComponent implements AfterContentChecked {
 }
 ```
 
-Solution acceptable ?
+Solution acceptable ? Ça paraît bizarre de faire un `markForCheck` dans un `ngAfterContentChecked`...
+
+### Solution avec `OnPush` sans `markForCheck`
+
+Si le composant le permet, on peut uniquement changer le mode de détection de changement, sans le déclencher manuellement.
+
+```typescript
+@Component({
+    changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class ParentComponent {
+
+    @ViewChildren(ChildComponent)
+    children: QueryList<ChildComponent>;
+
+}
+```
