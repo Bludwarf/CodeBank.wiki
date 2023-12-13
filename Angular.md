@@ -64,6 +64,12 @@ Dans ce cas, l'attribut a pour valeur la chaîne vide. Cela se traduit comme sui
 
 [Article](https://angularindepth.com/posts/1001/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error)
 
+Cet article distingue 3 scénario où l'erreur se produit :
+
+1. Service partagé
+2. Diffusion d'évènement synchrones
+3. Instanciation dynamique de composant
+
 ## @ViewChildren
 
 Quand un composant parent se base sur ses enfants pour calculer ses propriétés, on peut empêcher l'erreur en déclenchant manuellement la détection de changements, juste après l'initialisation des enfants annotés @@ViewChildren.
