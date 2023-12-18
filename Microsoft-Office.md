@@ -10,7 +10,7 @@
 - Importer le fichier XML
 
 ```xml
-<MesProprietes xmlns="MesProprietes">
+<MesProprietes xmlns="https://monsite.me/MesProprietes">
     <MaPropriete>Valeur de ma propriété</MaPropriete>
 </MesProprietes>
 ```
