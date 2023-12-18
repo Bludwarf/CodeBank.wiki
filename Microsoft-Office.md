@@ -10,9 +10,9 @@
 - Importer le fichier XML
 
 ```xml
-<MesProperties xmlns="MesProperties">
+<MesProprietes xmlns="MesProprietes">
     <MaPropriete>Valeur de ma propriété</MaPropriete>
-</MesProperties>
+</MesProprietes>
 ```
 
 ### Modifier
