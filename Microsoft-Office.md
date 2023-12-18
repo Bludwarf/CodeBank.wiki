@@ -4,20 +4,16 @@
 
 ### Créer
 
-Créer un fichier XML avec un namespace
+- Onglet Développeur
+- Volet Mappage XML
+- (Ajouter une nouvelle partie)
+- Importer le fichier XML
 
 ```xml
 <MesProperties xmlns="MesProperties">
     <MaPropriete>Valeur de ma propriété</MaPropriete>
 </MesProperties>
 ```
-
-Dans Word :
-
-- Onglet Développeur
-- Volet Mappage XML
-- (Ajouter une nouvelle partie)
-- Importer le fichier XML
 
 ### Modifier
 
