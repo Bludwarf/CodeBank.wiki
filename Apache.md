@@ -1,3 +1,9 @@
+# Liste des sites
+
+```shell
+apachectl -S
+```
+
 # Redirection
 
 Redirection d'une URL front vers un serveur back :
