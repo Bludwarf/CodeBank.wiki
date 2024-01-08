@@ -26,8 +26,14 @@ Stats globales :
 df -h
 ```
 
-Utilisation d'un dossier (les plus gros en premiers) :
+Utilisation d'un dossier :
 
 ```shell
-du -h | sort -rh
+du -h | sort -rh | more
+```
+
+Idem par fichier :
+
+```shell
+ls -lhS | more
 ```
