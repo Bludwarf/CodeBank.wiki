@@ -37,3 +37,17 @@ Idem par fichier :
 ```shell
 ls -lhS | more
 ```
+
+# Processus
+
+```shell
+top
+```
+
+Réglages :
+
+- `f`, choisir la colonne à filtrer puis `s` puis `q`
+- `o` puis `UTIL.=monuser` puis filtrer sur le user
+- `e` pour changer les unités
+- `X` puis `-1` pour mettre la largeur des colonnes en auto
+- `W` pour sauvegarder ces réglages
