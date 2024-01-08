@@ -20,8 +20,14 @@ usermod --gid <groupe> <utilisateur>
 
 # Disque
 
-Utilisation de l'espace disque :
+Stats globales :
 
 ```shell
 df -h
+```
+
+Utilisation d'un dossier (les plus gros en premiers) :
+
+```shell
+du -h | sort -rh
 ```
