@@ -17,3 +17,11 @@ Ajouter un groupe à utilisateur :
 ```shell
 usermod --gid <groupe> <utilisateur>
 ```
+
+# Disque
+
+Utilisation de l'espace disque :
+
+```shell
+df -h
+```
