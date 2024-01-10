@@ -140,3 +140,18 @@ export class ParentComponent {
 
 }
 ```
+
+# QueryList
+
+Par défaut, QueryList ne gère que les composants concrets. Si on souhaite utiliser une interface ou une classe abstraite, il faut ajouter l'annotation suivante dans chaque composant concret :
+
+```typescript
+@Component({
+    // ...
+    // Indique à Angular que ce composant doit apparaître dans une QueryList<AbstractComponent>
+    providers: [{provide: AbstractComponent, useExisting: forwardRef(() => ConcreteComponent)}],
+})
+export class ConcreteComponent extends AbstractComponent
+```
+
+[Source](https://stackoverflow.com/a/70424343/1655155)
