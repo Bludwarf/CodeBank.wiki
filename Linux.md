@@ -46,7 +46,7 @@ top
 
 Réglages :
 
-- `f`, choisir la colonne à filtrer puis `s` puis `q`
+- `f`, choisir la colonne à trier puis `s` puis `q`
 - `x` pour mettre en valeur la colonne triée
 - `o` puis `UTIL.=monuser` puis filtrer sur le user
 - `e` pour changer les unités
