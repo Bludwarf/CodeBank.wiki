@@ -49,7 +49,7 @@ Réglages :
 - `f`, choisir la colonne à trier puis `s` puis `q`
 - `x` pour mettre en valeur la colonne triée
 - `o` puis `UTIL.=monuser` puis filtrer sur le user
-- `e` pour changer les unités dans l'en-tête
+- `E` pour changer les unités dans l'en-tête
 - `e` pour changer les unités dans le tableau
 - `X` puis `-1` pour mettre la largeur des colonnes en auto
 - `W` pour sauvegarder ces réglages
