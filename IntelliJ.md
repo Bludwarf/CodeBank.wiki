@@ -23,3 +23,7 @@ Lorsque des conflits apparaissent quand on _rebase_ un _fixup commit_, voici com
 ![Commit nodes](https://raw.githubusercontent.com/Bludwarf/CodeBank/master/doc/intellij-resolve-conflicts.svg)
 
 Dans ce cas, on peut tester la baguette magique puis résoudre tous les conflits restants en utilisant le côté droit *Already rebased commits* à la place du côté gauche *Rebasing commit* puis en ajoutant les modifs réelles du côté gauche (on peut faire un diff entre *Left* et *Base* pour les retrouver).
+
+# Variables
+
+Ne pas utiliser `$ProjectFileDir$` mais plutôt `$PROJECT_DIR$`. La résolution de la 2e variable fonctionne plus souvent que la 1ère. Est-ce uniquement un problème de rafraichissement Maven (Reload All Projects dans la fenêtre Maven) ?
