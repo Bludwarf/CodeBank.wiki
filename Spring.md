@@ -29,3 +29,33 @@ Pour afficher le statut de la transaction courante liée au @Transactional :
 ```java
 TransactionAspectSupport.currentTransactionStatus()
 ```
+
+# Jackson
+
+## Dates
+
+Spring définit un ObjectMapper par défaut qui se configure avec le fichier de propriétés mais aussi avec du code.
+
+Exemples de propriétés :
+
+```properties
+spring.jackson.date-format=yyyy-MM-dd'T'HH:mm:ss.SSSXXX
+# Déjà à false par défaut dans Spring
+spring.jackson.serialization.write-dates-as-timestamps=false
+```
+
+Exemple de code :
+
+```java
+@Configuration
+@RequiredArgsConstructor
+public class JacksonConfig {
+
+    @Bean
+    public Jackson2ObjectMapperBuilderCustomizer jsonCustomizer() {
+        return builder -> builder
+                .timeZone(TimeZone.getTimeZone("UTC"))
+                ;
+    }
+}
+```
