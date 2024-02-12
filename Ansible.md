@@ -94,3 +94,36 @@ Dans un playbook :
         name: apache2
         state: reloaded
 ```
+
+# Exemples
+
+```yaml
+- name: Dézipper avec les bonnes permissions sur les dossiers
+  unarchive:
+    src: /tmp/zip-distant.zip
+    remote_src: true # Le ZIP se trouve sur l'hôte
+    dest: /opt/zip-distant/
+    mode: u=rwX,g=rX,o=rX
+```
+
+```yaml
+- name: Import de tâches sous condition et avec passage de variables
+  when: VARIABLE_BOOLEENNE
+  import_tasks:
+    file: tasks/autres-taches.yml
+  vars:
+    VARIABLE_A_PASSER: valeur
+```
+
+# Voir aussi
+
+- [Les mots-clés pour un Playbook](https://docs.ansible.com/ansible/latest/reference_appendices/playbooks_keywords.html)
+
+## Plugins
+
+- [assert](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/assert_module.html) : assertions
+- [copy](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/copy_module.html) : copie de fichiers
+- [import_tasks](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/import_tasks_module.html) : import de tâches
+- [replace](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/replace_module.html) : remplacement dans un fichier (sed)
+- [shell](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/sh_shell.html) : commandes shell
+- [unarchive](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/unarchive_module.html) : décompression d'archive ZIP
