@@ -30,6 +30,10 @@ Idem avec la valeur par défaut préfixée :
 VARIABLE_AVEC_VALEUR_PAR_DEFAUT: "{{ lookup('ansible.builtin.env', 'VARIABLE_D_ENVIRONNEMENT', default='PREFIXE_VALEUR_PAR_DEFAUT'+VARIABLE_CONTENANT_LA_VALEUR_PAR_DEFAUT) }}"
 ```
 
+## Booléens
+
+Affecter la valeur `true` ou `false` à une variable, suffit à la rendre booléenne. Le pipe `bool` n'est pas nécessaire.
+
 # Loop
 
 Exécuter des tâches à partir d'une liste d'éléments :
