@@ -80,6 +80,7 @@ Avec certaines variables :
 ```yaml
     - debug:
         var: listed_variables
+        verbosity: 1 # Exécuté uniquement si on lance le playbook Ansible avec "-v"
       vars:
         listed_variables:
           MA_VARIABLE: "{{MA_VARIABLE}}"
