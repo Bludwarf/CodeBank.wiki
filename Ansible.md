@@ -75,6 +75,16 @@ Dans un playbook :
     - debug: var=hostvars
 ```
 
+Avec certaines variables :
+
+```yaml
+    - debug:
+        var: listed_variables
+      vars:
+        listed_variables:
+          MA_VARIABLE: "{{MA_VARIABLE}}"
+```
+
 # Activer un site Apache
 
 ```yaml
