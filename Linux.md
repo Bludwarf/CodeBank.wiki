@@ -18,6 +18,18 @@ Ajouter un groupe à utilisateur :
 usermod --gid <groupe> <utilisateur>
 ```
 
+Retrouver un utilisateur à partir de son id :
+
+```shell
+id <id>
+```
+
+Retrouver un groupe à partir de son id :
+
+```shell
+getent group <id>
+```
+
 # Disque
 
 Stats globales :
