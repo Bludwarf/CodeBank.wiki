@@ -59,3 +59,34 @@ public class JacksonConfig {
     }
 }
 ```
+
+# Spécifications des properties
+
+Si aucune source pour décrire les properties n'est disponible, on peut en spécifier une dans le fichier `META-INF/additional-spring-configuration-metadata.json`. Exemple : 
+
+```properties
+{
+	"properties": [
+		{
+			"name": "module.oauth2.check-token-uri",
+			"type": "java.net.URI",
+			"description": "ACL check_token URI."
+		}
+	],
+	"hints": [
+		{
+			"name": "module.oauth2.check-token-uri",
+			"values": [
+				{
+					"value": "http://acl:8085/oauth/check_token",
+					"description": "ACL through gateway/registry."
+				},
+				{
+					"value": "http://localhost:8085/oauth/check_token",
+					"description": "Local ACL."
+				}
+			]
+		}
+	]
+}
+```
