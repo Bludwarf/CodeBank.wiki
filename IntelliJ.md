@@ -31,3 +31,6 @@ Ne pas utiliser `$ProjectFileDir$` mais plutôt `$PROJECT_DIR$`. La résolution 
 # TU Angular
 
 Modifier le Run Configuration pour utiliser le *Karma package* : `node_modules\@angular\cli`. Pas besoin de *Configuration file*.
+
+- [ ] Comment le définir dans les templates de *Run Configuration* ?
+
