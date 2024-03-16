@@ -27,3 +27,7 @@ Dans ce cas, on peut tester la baguette magique puis résoudre tous les conflits
 # Variables
 
 Ne pas utiliser `$ProjectFileDir$` mais plutôt `$PROJECT_DIR$`. La résolution de la 2e variable fonctionne plus souvent que la 1ère. Est-ce uniquement un problème de rafraichissement Maven (Reload All Projects dans la fenêtre Maven) ?
+
+# TU Angular
+
+Modifier le Run Configuration pour utiliser le *Karma package* : `node_modules\@angular\cli`. Pas besoin de *Configuration file*.
