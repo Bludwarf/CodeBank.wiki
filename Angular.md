@@ -154,4 +154,24 @@ Par défaut, QueryList ne gère que les composants concrets. Si on souhaite util
 export class ConcreteComponent extends AbstractComponent
 ```
 
+# Karma
+
+Ajouter la config Karma pour `ng test` : 
+
+```json
+{
+  "projects": {
+    "<mon-projet>": {
+      "architect": {
+        "test": {
+          "options": {
+            "karmaConfig": "./karma.conf.js"
+          }
+        }
+      }
+    }
+  }
+}
+```
+
 [Source](https://stackoverflow.com/a/70424343/1655155)
