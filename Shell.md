@@ -40,3 +40,14 @@ Pour Alpine :
 ```sh
 which envsubst || (apk update && apk add gettext)
 ```
+
+# Lecture de fichier
+
+Ligne par ligne :
+
+```bash
+while IFS="" read -r line || [ -n "$line" ]; do
+    printf 'Ligne : %s\n' "$line"
+  done <"$file"
+```
+[Source](https://stackoverflow.com/a/1521498/1655155).
