@@ -170,3 +170,18 @@ SELECT PG_TERMINATE_BACKEND(pid)
 FROM pg_stat_activity
 WHERE pid IN (...)
 ```
+
+# Liste des rôles d'un utilisateur
+
+```sql
+WITH RECURSIVE cte AS (
+    SELECT oid FROM pg_roles WHERE rolname = 'mlavigne'
+
+    UNION ALL
+    SELECT m.roleid
+    FROM   cte
+               JOIN   pg_auth_members m ON m.member = cte.oid
+)
+SELECT oid, oid::regrole::text AS rolename FROM cte;  -- oid & name
+```
+[Source](https://dba.stackexchange.com/a/56098/163637).
