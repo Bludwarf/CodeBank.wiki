@@ -185,3 +185,11 @@ WITH RECURSIVE cte AS (
 SELECT oid, oid::regrole::text AS rolename FROM cte;  -- oid & name
 ```
 [Source](https://dba.stackexchange.com/a/56098/163637).
+
+# Strings
+
+Saut de ligne : 
+
+```
+E'\n'
+```
