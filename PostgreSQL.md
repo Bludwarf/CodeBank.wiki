@@ -190,6 +190,6 @@ SELECT oid, oid::regrole::text AS rolename FROM cte;  -- oid & name
 
 Saut de ligne : 
 
-```
+```postgresql
 E'\n'
 ```
