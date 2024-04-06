@@ -175,3 +175,11 @@ Ajouter la config Karma pour `ng test` :
 ```
 
 [Source](https://stackoverflow.com/a/70424343/1655155)
+
+# Jasmine
+
+Lancer certains tests : 
+
+```bash
+ng test --include='**/notes.spec.ts'
+```
