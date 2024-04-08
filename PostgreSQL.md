@@ -193,3 +193,14 @@ Saut de ligne :
 ```postgresql
 E'\n'
 ```
+
+# Paramètres
+
+```postgresql
+-- Valeur du littérale du paramètre
+SELECT :param;
+-- Entre simple quotes
+SELECT :'param';
+-- Entre double quotes
+SELECT :"param";
+```
