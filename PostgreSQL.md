@@ -39,6 +39,18 @@ USING joined_table J
 WHERE D.j_id = J.id;
 ```
 
+Avec un `LEFT OUTER JOIN` : 
+
+```postgresql
+DELETE
+FROM target
+    USING target AS target_alias
+        LEFT OUTER JOIN joined ON target_alias.uid_legal_case = joined.uid
+WHERE target.uid = target_alias.uid
+  AND joined IS NULL;
+```
+[Source](https://stackoverflow.com/a/33723604/1655155)
+
 Avec deux tables :
 
 ```sql
