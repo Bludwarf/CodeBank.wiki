@@ -41,7 +41,7 @@ WHERE D.j_id = J.id;
 
 Avec un `LEFT OUTER JOIN` : 
 
-```postgresql
+```sql
 DELETE
 FROM target
     USING target AS target_alias
@@ -202,13 +202,13 @@ SELECT oid, oid::regrole::text AS rolename FROM cte;  -- oid & name
 
 Saut de ligne : 
 
-```postgresql
+```sql
 E'\n'
 ```
 
 # Paramètres
 
-```postgresql
+```sql
 -- Valeur du littérale du paramètre
 SELECT :param;
 -- Entre simple quotes
