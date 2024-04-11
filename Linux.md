@@ -30,6 +30,17 @@ Retrouver un groupe à partir de son id :
 getent group <id>
 ```
 
+Supprimer un utilisateur :
+
+```shell
+userdel <utilisateur>
+```
+
+Supprimer un groupe :
+
+```shell
+groupdel <groupe>
+```
 # Disque
 
 Stats globales :
