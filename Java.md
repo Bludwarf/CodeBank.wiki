@@ -10,3 +10,7 @@ Lancer le programme Java avec les paramètres JVM suivants :
 -Djavax.net.ssl.trustStore=C:\Java\truststore.jks
 -Djavax.net.ssl.trustStorePassword=changeit
 ```
+
+# Dates
+
+- [Conversion LocalDateTime et Date](https://www.baeldung.com/java-date-to-localdate-and-localdatetime)
