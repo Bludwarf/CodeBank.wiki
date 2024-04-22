@@ -193,3 +193,5 @@ this.ngZone.runOutsideAngular(() => {
   // code...
 })
 ```
+
+- [ ] Différence entre `runOutsideAngular` et `run` ?
