@@ -183,3 +183,13 @@ Lancer certains tests :
 ```bash
 ng test --include='**/notes.spec.ts'
 ```
+
+# setTimeout en boucle
+
+Lancer un évènement setTimeout dans un composant déclenche une détection de changement Angular, qui peut conduire à un boucle sans fin. Dans ce cas utiliser plutôt : 
+
+```typescript
+this.ngZone.runOutsideAngular(() => {
+  // code...
+})
+```
