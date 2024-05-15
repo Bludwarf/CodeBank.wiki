@@ -162,6 +162,7 @@ Avec certaines variables :
 - Outils visuels pour comparer les résultats du mode diff:
   - https://megatops.github.io/PatchViewer/
   - https://diffy.org/
+  - Outil intéressant pour préparer le diff avant visualisation (suppression des espaces) : combinediff (à tester)
 
 ## Plugins
 
