@@ -34,6 +34,36 @@ VARIABLE_AVEC_VALEUR_PAR_DEFAUT: "{{ lookup('ansible.builtin.env', 'VARIABLE_D_E
 
 Affecter la valeur `true` ou `false` à une variable, suffit à la rendre booléenne. Le pipe `bool` n'est pas nécessaire.
 
+## vars VS defaults
+
+Si un rôle est réutilisé plusieurs fois, ses defaults sont écrasées si on l'appelle au moins une fois avec des vars. Dans ce cas, il faut l'appeler partout avec des vars.
+
+Exemple :
+
+```
+├───apache
+│   ├───meta
+│   │       main.yml avec allow_duplicates: true
+│   ├───defaults
+│   │       main.yml avec x=0
+├───app1
+│   ├───meta
+│   │       main.yml : dependencies[].role: apache sans vars
+├───app2
+│   ├───meta
+│   │       main.yml : dependencies[].role: apache avec vars.x=2
+```
+
+Créera deux version des tâches apache mais avec x=2 dans les deux versions.
+
+Pour avoir respectivement x=1 et x=2 : 
+
+```
+├───app1
+│   ├───meta
+│   │       main.yml : dependencies[].role: apache avec vars.x=1
+```
+
 # Loop
 
 Exécuter des tâches à partir d'une liste d'éléments :
