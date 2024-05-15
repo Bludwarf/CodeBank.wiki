@@ -160,7 +160,7 @@ Avec certaines variables :
 
 - [Les mots-clés pour un Playbook](https://docs.ansible.com/ansible/latest/reference_appendices/playbooks_keywords.html)
 - Outils visuels pour comparer les résultats du mode diff:
-  - http://megatops.github.io/PatchViewer/
+  - https://megatops.github.io/PatchViewer/
   - https://diffy.org/
 
 ## Plugins
