@@ -40,17 +40,17 @@ Si un rôle est réutilisé plusieurs fois, ses defaults sont écrasées si on l
 
 Exemple :
 
-```
-├───apache
-│   ├───meta
+```bash
+├── apache
+│   ├── meta
 │   │       main.yml avec allow_duplicates: true
-│   ├───defaults
+│   ├── defaults
 │   │       main.yml avec x=0
 ├───app1
-│   ├───meta
+│   ├── meta
 │   │       main.yml : dependencies[].role: apache sans vars
 ├───app2
-│   ├───meta
+│   ├── meta
 │   │       main.yml : dependencies[].role: apache avec vars.x=2
 ```
 
@@ -58,9 +58,9 @@ Créera deux version des tâches apache mais avec x=2 dans les deux versions.
 
 Pour avoir respectivement x=1 et x=2 : 
 
-```
-├───app1
-│   ├───meta
+```bash
+├── app1
+│   ├── meta
 │   │       main.yml : dependencies[].role: apache avec vars.x=1
 ```
 
