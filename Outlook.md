@@ -1,4 +1,4 @@
-# Ajout de photo
+# Photo de contact
 
 Lorsque l'ajout de photo est impossible sur un contact, on peut utiliser l'alternative suivante :
 
