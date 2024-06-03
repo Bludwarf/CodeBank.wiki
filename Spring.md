@@ -1,3 +1,9 @@
+# Bonnes pratiques
+
+## Field VS Getter
+
+Ne pas rendre visibles les champs d'un `@Component` visibles (> private) car cela peut perturber l'injection. Observé par un TU qui passe dans l'IDE mais plus dans maven. Utiliser à la place des getters.
+
 # Logs debug
 
 Pour debug les échanges HTTP :
