@@ -11,4 +11,4 @@ Pour vérifier les versions d'un package : https://semver.npmjs.com/.
 
 # Ancienne version Node
 
-Ajouter l'option `--lockfile-version 1` pour builder pour une ancienne version de Node (npm < 7).
+Ajouter l'option `--lockfile-version 1` pour builder pour une ancienne version de Node (Node < 14? et npm < 7).
