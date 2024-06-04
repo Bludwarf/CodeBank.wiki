@@ -36,4 +36,9 @@ Si le parent reste bloqué sur un commit du sous-module :
 2. Côté parent : Mettre à jour le parent avec `git submodule update --remote`
 3. Côté parent : Commiter le commit du sous-module référencé par le parent
 
-Si toujours bloqué : changer temporairement le mode de checkout du projet de `fetch` à `clone` dans `/-/settings/ci_cd#js-general-pipeline-settings`.
+Si toujours bloqué : 
+
+1. Changer le mode de checkout du projet de `fetch` à `clone` dans `/-/settings/ci_cd#js-general-pipeline-settings`
+2. Vider le cache des Runners (aucun effet apparemment)
+3. Relancer le job
+4. Comment revenir à l'état nominal ?
