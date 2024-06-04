@@ -27,3 +27,11 @@ Pour se mettre à jour automatiquement sur la pointe de la branche référencée
     GIT_SUBMODULE_FORCE_HTTPS: "true" # Pour éviter des erreurs avec le git clone en SSH
     GIT_SUBMODULE_UPDATE_FLAGS: --remote # update des sous-modules git
 ```
+
+## Débloquer un commit
+
+Si le parent reste bloqué sur un commit du sous-module :
+
+1. Côté sous-module : Commiter une modif bidon sur le sous-module
+2. Côté parent : Mettre à jour le parent avec `git submodule update --remote`
+3. Côté parent : Commiter le commit du sous-module référencé par le parent
