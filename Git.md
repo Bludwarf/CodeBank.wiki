@@ -9,6 +9,12 @@ git config user.email mathieu.lavigne@ma-boite.com
 
 # Sous modules
 
+Initialisation :
+
+```bash
+git submodule add --branch master --name mon-sous-module git@mon.gitlab.fr:mon-groupe/mon-sous-module.git dossier-pour-mon-sous-module
+```
+
 ## Configuration avec GitLab
 
 Pour se mettre à jour automatiquement sur la pointe de la branche référencée :
