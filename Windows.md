@@ -29,3 +29,7 @@ Mais pour mysql :
 
     mysqladmin -u root shutdown
     mysqld --install
+
+# Clavier avec majuscules accentuées
+
+https://www.01net.com/telecharger/utilitaire/accessibilite/clavier-francais-avec-lettres-accentuees-en-majuscule.html
