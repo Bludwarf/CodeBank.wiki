@@ -11,6 +11,8 @@ Lancer le programme Java avec les paramètres JVM suivants :
 -Djavax.net.ssl.trustStorePassword=changeit
 ```
 
+**Attention** : il semblerait que le fait de préciser un trustStore spécifique remplace l'utilisation du keyStore de la JRE...
+
 # Dates
 
 - [Conversion LocalDateTime et Date](https://www.baeldung.com/java-date-to-localdate-and-localdatetime)
