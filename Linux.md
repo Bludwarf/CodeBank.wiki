@@ -63,6 +63,8 @@ ls -lhS | more
 
 # Processus
 
+## Liste
+
 ```shell
 top
 ```
@@ -77,3 +79,7 @@ Réglages :
 - `X` puis `-1` pour mettre la largeur des colonnes en auto
 - `W` pour sauvegarder ces réglages
 - `i` pour afficher uniquement les processus actifs
+
+## OOM-Killer
+
+Processus killés par manque de mémoire : https://www.oracle.com/fr/technical-resources/articles/it-infrastructure/dev-oom-killer.html
