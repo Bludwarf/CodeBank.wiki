@@ -82,17 +82,7 @@ Réglages :
 
 ## Écrire dans un fichier
 
-Créer le script ps.sh :
-
-```shell
-# Écrit les 10 tâches les plus consommatrices de mémoire dans un fichier de log
-sudo ps -ax -o pid,%cpu,rss,user --sort=-rss | head -n11 | tail -n10 | sed "s/^/$(date '+%Y-%m-%d %H:%M:%S'): /" >> ps.log
-
-# Limite la taille du fichier de log
-tail -n1000 ps.log | sponge ps.log
-```
-
-Ajouter le cron : `* * * * * ~/ps.sh`
+Cf. https://gist.github.com/Bludwarf/345f1668ee83f5df0975c392085d61cb.
 
 ## OOM-Killer
 
