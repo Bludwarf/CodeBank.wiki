@@ -87,3 +87,5 @@ Cf. https://gist.github.com/Bludwarf/345f1668ee83f5df0975c392085d61cb.
 ## OOM-Killer
 
 Processus killés par manque de mémoire : https://www.oracle.com/fr/technical-resources/articles/it-infrastructure/dev-oom-killer.html
+
+Ajustements : https://www.baeldung.com/linux/memory-overcommitment-oom-killer
