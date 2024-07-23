@@ -19,6 +19,7 @@ RAF :
 - [ ] on a que l'URL de mémoire, ajouter un exemple 
 - [ ] l'une des deux propriétés n'a aucun effet, la supprimer dans ce cas
 - [ ] sensible à la casse ?
+- [ ] quelle différence avec https://www.baeldung.com/spring-resttemplate-logging#logging-headersbody-with-apache-httpclient ?
 
 # Authent
 
