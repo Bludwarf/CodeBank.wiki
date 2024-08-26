@@ -4,7 +4,9 @@
 
 Ne pas rendre visibles les champs d'un `@Component` visibles (> private) car cela peut perturber l'injection. Observé par un TU qui passe dans l'IDE mais plus dans maven. Utiliser à la place des getters.
 
-# Logs debug
+# Logs
+
+## Logs debug
 
 Pour debug les échanges HTTP :
 
@@ -20,6 +22,18 @@ RAF :
 - [ ] l'une des deux propriétés n'a aucun effet, la supprimer dans ce cas
 - [ ] sensible à la casse ?
 - [ ] quelle différence avec https://www.baeldung.com/spring-resttemplate-logging#logging-headersbody-with-apache-httpclient ?
+
+## Logs ExceptionHandlerExceptionResolver
+
+Certains logs sont activés par la propriété `spring.mvc.log-resolved-exception=true`. Cette propriété est positionnée par défaut lorsqu'on utilise DevTools. Exemple de logs concernés :
+
+```
+2024-08-23_16:02:42.957 WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.modelmapper.MappingException: ModelMapper mapping errors:
+
+1) Converter [org.modelmapper.internal.converter.BooleanConverter@6b0f62e3](mailto:org.modelmapper.internal.converter.BooleanConverter@6b0f62e3) failed to convert int to boolean.
+
+1 error]
+```
 
 # Authent
 
