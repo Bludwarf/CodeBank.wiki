@@ -209,10 +209,14 @@ E'\n'
 # Paramètres
 
 ```sql
--- Valeur du littérale du paramètre
+-- Valeur littérale du paramètre
 SELECT :param;
 -- Entre simple quotes
 SELECT :'param';
 -- Entre double quotes
 SELECT :"param";
+-- Booléen
+SELECT :{?param};
 ```
+
+[Doc](https://www.postgresql.org/docs/current/app-psql.html#APP-PSQL-INTERPOLATION)
