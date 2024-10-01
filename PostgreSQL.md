@@ -183,6 +183,12 @@ FROM pg_stat_activity
 WHERE pid IN (...)
 ```
 
+Pour éviter de supprimer sa propre connexion, ajouter au WHERE :
+
+```sql
+pid <> pg_backend_pid()
+```
+
 # Liste des rôles d'un utilisateur
 
 ```sql
