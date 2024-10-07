@@ -3,7 +3,7 @@
 ```bash
 git config user.name "Mathieu LAVIGNE"
 git config user.email mathieu.lavigne@ma-boite.com
-# TODO auto squash
+git config --global rebase.autosquash true
 # TODO auto CRLF
 ```
 
