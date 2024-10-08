@@ -4,7 +4,8 @@
 git config user.name "Mathieu LAVIGNE"
 git config user.email mathieu.lavigne@ma-boite.com
 git config --global rebase.autosquash true
-# TODO auto CRLF
+git config --global pull.rebase true
+git config --global core.autocrlf true
 ```
 
 # Sous modules
