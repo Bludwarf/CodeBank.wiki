@@ -1,8 +1,8 @@
 # Configuration par défaut
 
 ```bash
-git config user.name "Mathieu LAVIGNE"
-git config user.email mathieu.lavigne@ma-boite.com
+git config --global user.name "Mathieu LAVIGNE"
+git config --global user.email mathieu.lavigne@ma-boite.com
 git config --global rebase.autosquash true
 git config --global pull.rebase true
 git config --global core.autocrlf true
