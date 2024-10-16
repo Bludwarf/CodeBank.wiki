@@ -69,7 +69,7 @@ Pour avoir respectivement x=1 et x=2 :
 Exécuter des tâches à partir d'une liste d'éléments :
 
 ```yaml
-- name: Nom du block (block) # invisible dans les logs Ansible
+- name: Nom du block (block) # invisible dans les logs Ansible (optionnel)
   block:
     - name: Nom du block # visible dans les logs Ansible
       loop:
