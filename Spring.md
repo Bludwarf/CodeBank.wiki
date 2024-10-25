@@ -111,3 +111,7 @@ Si aucune source pour décrire les properties n'est disponible, on peut en spéc
 	]
 }
 ```
+
+# Custom SpEL expression @PreAuthorize
+
+[Gist](https://gist.github.com/Bludwarf/7626eb819142ddbd10e367d7e348a8f9).
