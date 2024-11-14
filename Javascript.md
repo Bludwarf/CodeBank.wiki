@@ -10,6 +10,6 @@ Récupérer toutes les occurences :
 
 ```javascript
 const queryParams = new URLSearchParams({
-	'paramName': paramStringValue,
+	paramName: paramStringValue,
 });
 ```
