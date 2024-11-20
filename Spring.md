@@ -139,7 +139,7 @@ Pile d'appel :
 - simpleJpaRepository.getById(id) : Implémentation par défaut de Spring Data JPA
 - entityManager.getReference(id) : Appel à Hibernate
 
-Quand on appelle getById c'est bien Hibernate qui lance l'exception via la méthode org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.JpaEntityNotFoundDelegate#handleEntityNotFound (testé avec org.hibernate.orm:hibernate-core:6.4.10.Final dans Spring Boot 3.2.9). Cette méthode n'est lancée que si on utilise réellement l'entité (cf. propriété Hibernate `hibernate.jpa.compliance.proxy`).
+Quand on appelle getById c'est bien Hibernate qui lance l'exception via la méthode org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.JpaEntityNotFoundDelegate#handleEntityNotFound (testé avec org.hibernate.orm:hibernate-core:6.4.10.Final dans Spring Boot 3.2.9). Cette exception n'est lancée que si on utilise réellement l'entité (cf. propriété Hibernate `hibernate.jpa.compliance.proxy`).
 
 Voir cet [article](https://www.baeldung.com/hibernate-entitynotfoundexception), en se focalisant sur le 1er cas `EntityManager.getReference`.
 
