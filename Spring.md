@@ -128,3 +128,9 @@ Principe de nommer une méthode de Repository en suivant une convention pour en 
 [Source](https://www.baeldung.com/spring-data-derived-queries)
 
 Ce [post](https://stackoverflow.com/questions/38509882/how-are-spring-data-repositories-actually-implemented) explique comment Spring implémente ce mécanisme. L'implémentation par défaut se trouve dans la classe [SimpleJpaRepository](https://github.com/spring-projects/spring-data-jpa/blob/1.10.2.RELEASE/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java#L74).
+
+## EntityNotFoundException
+
+Quand on appelle getById c'est bien Hibernate qui lance l'exception via la méthode org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.JpaEntityNotFoundDelegate#handleEntityNotFound (testé avec Spring Boot 3.2.9).
+
+[Article](https://www.baeldung.com/hibernate-entitynotfoundexception)
