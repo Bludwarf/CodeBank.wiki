@@ -143,6 +143,8 @@ Quand on appelle getById c'est bien Hibernate qui lance l'exception via la méth
 
 Voir cet [article](https://www.baeldung.com/hibernate-entitynotfoundexception), en se focalisant sur le 1er cas `EntityManager.getReference`.
 
+*Ce qui n'est pas cohérent*, c'est qu'une méthode getByCode, par exemple, renvoie null au lieu de lancer une exception.
+
 ### null (Spring Boot 2)
 
 Pile d'appel :
