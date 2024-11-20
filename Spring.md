@@ -129,9 +129,7 @@ Principe de nommer une méthode de Repository en suivant une convention pour en 
 
 Ce [post](https://stackoverflow.com/a/38511337/1655155) explique comment Spring implémente ce mécanisme. L'implémentation par défaut se trouve dans la classe [SimpleJpaRepository](https://github.com/spring-projects/spring-data-jpa/blob/1.10.2.RELEASE/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java#L74).
 
-## getById
-
-On appelle repo.(id) sur une entité qui n'existe pas.
+## getById sur une entité qui n'existe pas
 
 ### EntityNotFoundException (Spring Boot 3)
 
@@ -145,7 +143,7 @@ Quand on appelle getById c'est bien Hibernate qui lance l'exception via la méth
 
 Voir cet [article](https://www.baeldung.com/hibernate-entitynotfoundexception), en se focalisant sur le 1er cas `EntityManager.getReference`.
 
-### NoResultException (Spring Boot 2)
+### null (Spring Boot 2)
 
 Pile d'appel :
 
@@ -154,3 +152,12 @@ Pile d'appel :
 - org.hibernate.query.internal.AbstractProducedQuery#getSingleResult : lance une exception NoResultException catchée par JpaQueryExecution
 
 Avec Spring Boot 2 on ne renvoie pas d'exception mais simplement null.
+
+### Comparatif
+
+| Version de Spring Boot         | 2                                                                       | 3                                                                           |
+|--------------------------------|-------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| Implémentation Spring Data JPA | org.springframework.data.jpa.repository.query.JpaQueryExecution#execute | org.springframework.data.jpa.repository.support.SimpleJpaRepository#getById |
+| Implémentation Hibernate       | org.hibernate.query.internal.AbstractProducedQuery#getSingleResult      | org.hibernate.proxy.AbstractLazyInitializer#initialize                      |
+| Exception lancée par Hibernate | javax.persistence.NoResultException                                     | jakarta.persistence.EntityNotFoundException                                 |
+| Résultat de Spring Data JPA    | Renvoie null                                                            | Relaie l'exception lancée par Hibernate                                     |
