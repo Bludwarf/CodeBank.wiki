@@ -120,6 +120,9 @@ Si aucune source pour décrire les properties n'est disponible, on peut en spéc
 
 ## Derived Query Methods
 
-Principe de nommer une méthode de Repository en suivant une convention pour en déduire la requête SQL.
+Principe de nommer une méthode de Repository en suivant une convention pour en déduire la requête SQL. Exemples :
+
+- getById
+- findById
 
 Cf. [Article baeldung](https://www.baeldung.com/spring-data-derived-queries)
