@@ -131,6 +131,6 @@ Ce [post](https://stackoverflow.com/questions/38509882/how-are-spring-data-repos
 
 ## EntityNotFoundException
 
-Quand on appelle getById c'est bien Hibernate qui lance l'exception via la méthode org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.JpaEntityNotFoundDelegate#handleEntityNotFound (testé avec Spring Boot 3.2.9).
+Quand on appelle getById c'est bien Hibernate qui lance l'exception via la méthode org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.JpaEntityNotFoundDelegate#handleEntityNotFound (testé avec org.hibernate.orm:hibernate-core:6.4.10.Final dans Spring Boot 3.2.9).
 
 Voir cet [article](https://www.baeldung.com/hibernate-entitynotfoundexception), en se focalisant sur le 1er cas `EntityManager.getReference`.
