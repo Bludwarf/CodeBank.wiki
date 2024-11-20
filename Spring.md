@@ -115,3 +115,11 @@ Si aucune source pour décrire les properties n'est disponible, on peut en spéc
 # Custom SpEL expression @PreAuthorize
 
 [Gist](https://gist.github.com/Bludwarf/7626eb819142ddbd10e367d7e348a8f9).
+
+# Spring Data JPA
+
+## Derived Query Methods
+
+Principe de nommer une méthode de Repository en suivant une convention pour en déduire la requête SQL.
+
+Cf. [Article baeldung](https://www.baeldung.com/spring-data-derived-queries)
