@@ -143,7 +143,9 @@ Quand on appelle getById c'est bien Hibernate qui lance l'exception via la méth
 
 Voir cet [article](https://www.baeldung.com/hibernate-entitynotfoundexception), en se focalisant sur le 1er cas `EntityManager.getReference`.
 
-*Ce qui n'est pas cohérent*, c'est qu'une méthode getByCode, par exemple, renvoie null au lieu de lancer une exception.
+**Ce qui n'est pas cohérent**, c'est qu'une méthode getByCode, par exemple, renvoie null au lieu de lancer une exception.
+
+Solution possible : définir une méthode findById dans le repo qui renvoie un objet plutôt qu'un Optional. On reste cohérent avec le principe `get => exception / find => null`.
 
 ### null (Spring Boot 2)
 
