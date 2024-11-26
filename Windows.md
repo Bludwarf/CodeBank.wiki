@@ -33,3 +33,11 @@ Mais pour mysql :
 # Clavier avec majuscules accentuées
 
 https://www.01net.com/telecharger/utilitaire/accessibilite/clavier-francais-avec-lettres-accentuees-en-majuscule.html
+
+# Certificats CA
+
+Pour en ajouter un :
+
+- Exécuter `certlm.msc`
+- Déplier le magasin *Autorités de certification racines de confiance* > *Certificats*
+- Clic droit > *Toutes les tâches* > *Importer...*
