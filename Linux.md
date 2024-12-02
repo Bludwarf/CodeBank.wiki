@@ -24,7 +24,7 @@ Retrouver un utilisateur à partir de son id :
 id <id>
 ```
 
-Retrouver un groupe à partir de son id :
+Retrouver un groupe à partir de son id (numérique ou textuel) :
 
 ```shell
 getent group <id>
