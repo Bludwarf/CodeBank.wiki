@@ -10,6 +10,24 @@ Méthode sans paramètre "authorization" :
 !__context__.parameters.any { it.name.equalsIgnoreCase("authorization") }
 ```
 
+Formule PostgreSQL de sélection d'un champ JSON sans conversion en booléen :
+
+```groovy
+import com.intellij.psi.PsiLiteralExpression
+import com.intellij.psi.PsiLiteralValue
+import com.intellij.psi.PsiReferenceExpression
+import com.intellij.psi.impl.source.tree.java.PsiReferenceExpressionImpl
+
+if (__context__ == null) return false;
+if (__context__ instanceof PsiLiteralExpression) {
+    final PsiLiteralExpression expr = (PsiLiteralExpression) __context__;
+    final String value = expr.getValue();
+    return value.contains("->>") && !value.endsWith("::boolean")
+} else {
+    return false;
+}
+```
+
 Plus d'infos sur les inspections scriptées : https://ijnspector.wordpress.com/2019/05/21/script-filtering/.
 
 # Build IntelliJ vs Build Maven
