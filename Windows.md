@@ -41,3 +41,7 @@ Pour en ajouter un :
 - Exécuter `certlm.msc`
 - Déplier le magasin *Autorités de certification racines de confiance* > *Certificats*
 - Clic droit > *Toutes les tâches* > *Importer...*
+
+# Agent SSH
+
+Activer le service *OpenSSH Authentication Agent*.
