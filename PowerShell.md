@@ -30,3 +30,12 @@ Déchiffrement pour obtenir le mot-de-passe en clair :
 $password_clear = [System.Runtime.InteropServices.Marshal]::PtrToStringAuto([System.Runtime.InteropServices.Marshal]::SecureStringToCoTaskMemUnicode($password))
 ```
 
+## Modifier l'historique
+
+Modifier le fichier renvoyer par la commande :
+
+```powershell
+(Get-PSReadlineOption).HistorySavePath
+```
+
+[source]((Get-PSReadlineOption).HistorySavePath)
