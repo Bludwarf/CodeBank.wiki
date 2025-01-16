@@ -44,9 +44,9 @@ Exemple de sortie de l'utilitaire :
 	# The certificate is not valid for the requested usage.
 	# 1 matches found for "2148204816"
 
-[Blog](https://techcommunity.microsoft.com/blog/iis-support-blog/client-certificate-revisited%E2%80%A6-how-to-troubleshoot-client-certificate-related-iss/348053) pour aider à debug des erreurs TLS.
-
 Cette erreur peut se produire lorsque le certificat ne correspond pas à ses `extendedKeyUsage`. Par exemple qu'il déclare `serverAuth` uniquement alors qu'on l'utilise pour `clientAuth`. Cf [doc OpenSSL](https://docs.openssl.org/3.0/man5/x509v3_config/#extended-key-usage).
+
+[Blog](https://techcommunity.microsoft.com/blog/iis-support-blog/client-certificate-revisited%E2%80%A6-how-to-troubleshoot-client-certificate-related-iss/348053) pour aider à debug des erreurs TLS.
 
 # Identifiant de Site
 
