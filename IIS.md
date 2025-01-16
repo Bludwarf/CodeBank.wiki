@@ -37,6 +37,13 @@ On distingue 3 codes d'erreurs :
 - 16 : le sous-statut (`sc-substatus`) (cf. [liste](https://www.splunk.com/en_us/blog/tips-and-tricks/decoding-iis-logs.html))
 - 2148204816 : un code d'erreur spécifique Windows (`sc-win32-status`) (cf. [liste](https://learn.microsoft.com/fr-fr/windows/win32/debug/system-error-code-lookup-tool) via l'utilitaire `Err_*.exe`)
 
+Exemple de sortie de l'utilitaire :
+
+	# for decimal -2146762480 / hex 0x800b0110
+	  CERT_E_WRONG_USAGE                                             winerror.h
+	# The certificate is not valid for the requested usage.
+	# 1 matches found for "2148204816"
+
 [Blog](https://techcommunity.microsoft.com/blog/iis-support-blog/client-certificate-revisited%E2%80%A6-how-to-troubleshoot-client-certificate-related-iss/348053) pour aider à debug des erreurs TLS.
 
 # Identifiant de Site
