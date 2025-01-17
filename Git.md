@@ -1,11 +1,18 @@
 # Configuration par défaut
 
 ```bash
-git config --global user.name "Mathieu LAVIGNE"
-git config --global user.email mathieu.lavigne@ma-boite.com
+git config --global user.name Bludwarf
+git config --global user.email bludwarf@gmail.com
 git config --global rebase.autosquash true
 git config --global pull.rebase true
 git config --global core.autocrlf true
+```
+
+Modifs pour du pro :
+
+```bash
+git config --global user.name "Mathieu LAVIGNE"
+git config --global user.email mathieu.lavigne@ma-boite.com
 ```
 
 # Sous modules
