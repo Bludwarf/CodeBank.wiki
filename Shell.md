@@ -11,6 +11,7 @@ MOUNT="/bin/mount"
 basedir=`dirname $0`
 user=$(whoami)
 RETOUR=$?
+VAR=${!VARNAME} # Déclaration de variable avec un nom dynamique
 ```
 
 # Aperçu de fichier
