@@ -14,6 +14,12 @@ RETOUR=$?
 VAR=${!VARNAME} # Déclaration de variable avec un nom dynamique
 ```
 
+Vérification de variables :
+
+```sh
+if [ -z "$VAR" ]; then echo "Chaîne vide"; exit 1; fi
+```
+
 # Aperçu de fichier
 
 Première ligne d'un fichier.
