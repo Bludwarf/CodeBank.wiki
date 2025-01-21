@@ -12,7 +12,7 @@ basedir=`dirname $0`
 user=$(whoami)
 RETOUR=$?
 VAR=${!VARNAME} # Déclaration de variable avec un nom dynamique
-ESCAPED_MULTILINE="${MULTILINE/$'\n'/\\n}" # Échappement des sauts de ligne contenu dans une variable
+ESCAPED_MULTILINE="${MULTILINE//$'\n'/\\n}" # Échappement des sauts de ligne contenu dans une variable (uniquement le premier si / au lieu de //)
 ```
 
 Vérification de variables :
