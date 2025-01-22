@@ -4,6 +4,12 @@
 apachectl -S
 ```
 
+# Liste des modules
+
+```shell
+apachectl -M
+```
+
 # Redirection
 
 Redirection d'une URL front vers un serveur back :
