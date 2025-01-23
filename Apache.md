@@ -91,4 +91,11 @@ Attention à bien vérifier les points suivants :
 * La clé n'est pas chiffrée
 * Le fichier ne contient pas de certificat intermédiaires ou racine, ou alors ils ne se trouvent pas juste à côté de la clé
 
+On peut vérifier les logs avec `LoLevel ssl:debug` au rechargement Apache :
+
+* `AH02207: loaded 1 client certs for SSL proxy` si le fichier est accepté
+* `loaded 2 intermediate CAs for cert 0:  [subject: ` s'il contient des certificats intermédiaires ou racines
+* `AH02206: no client certs found for SSL proxy` sinon
+* `downstream server wanted client certificate but none are configured` sinon et si on tente quand même une requête
+
 [doc](https://httpd.apache.org/docs/current/mod/mod_ssl.html#sslproxymachinecertificatefile)
