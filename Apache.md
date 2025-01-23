@@ -89,6 +89,6 @@ Attention à bien vérifier les points suivants :
 * Le fichier contient la concaténation du certificat et de la clé privée
 * La clé est au format PKCS1 RSA
 * La clé n'est pas chiffrée
-* Le fichier ne contient pas de certificat intermédiaires ou racine (erreur lorsqu'ils se trouvent entre le certif et la clé)
+* Le fichier ne contient pas de certificat intermédiaires ou racine, ou alors ils ne se trouvent pas juste à côté de la clé
 
 [doc](https://httpd.apache.org/docs/current/mod/mod_ssl.html#sslproxymachinecertificatefile)
