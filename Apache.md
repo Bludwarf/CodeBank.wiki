@@ -39,17 +39,26 @@ Pour écouter les requêtes qui arrive sur le serveur via le port 80. Toutes les
 Pour augmenter le niveau des logs du fichier `/var/log/apache2/error.log` :
 
 ```apacheconf
-LogLevel debug
+    LogLevel debug
 ```
 
 Condition sur le header `Host` de la requête :
 
 ```apacheconf
-ServerName mon-host.fr
+    ServerName mon-host.fr
 ```
 
 On peut le tester en local avec curl : 
 
 ```bash
 curl http://mon-host.fr/ -vvvv --resolve mon-host.fr:80:127.0.0.1
+```
+
+## Module proxy et proxy_http
+
+Pour rediriger toutes les requêtes vers un site externe :
+
+```apacheconf
+    ProxyPass "/"  "https://postman-echo.com/get/"
+    ProxyPassReverse "/"  "https://postman-echo.com/get/"
 ```
