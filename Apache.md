@@ -1,10 +1,18 @@
-# Liste des sites
+# Commandes utiles
+
+Vérifier la configuration :
+
+```shell
+apachectl configtest
+```
+
+Liste des sites :
 
 ```shell
 apachectl -S
 ```
 
-# Liste des modules
+Liste des modules :
 
 ```shell
 apachectl -M
