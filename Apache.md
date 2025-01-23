@@ -29,7 +29,7 @@ Redirection d'une URL front vers un serveur back :
 
 # Configuration d'un site
 
-Pour écouter les requêtes qui arrive sur le serveur via le port 80. Toutes les commandes suivantes sont à intégrer dans cet élément XML.
+Pour écouter les requêtes qui arrive sur le serveur via le port 80. Toutes les commandes suivantes sont à intégrer dans ce contexte de *serveur virtuel*.
 
 ```apacheconf
 <VirtualHost *:80>
@@ -63,8 +63,9 @@ Pour rediriger toutes les requêtes vers un site externe en utilisant `http` :
     ProxyPassReverse "/"  "https://postman-echo.com/get/"
 ```
 
-Pour utiliser `https`, ajouter :
+Pour utiliser `https`, activer le module `ssl` et ajouter :
 
 ```apacheconf
     SSLProxyEngine on
 ```
+[doc](https://httpd.apache.org/docs/current/mod/mod_ssl.html#sslproxyengine)
