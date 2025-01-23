@@ -56,9 +56,15 @@ curl http://mon-host.fr/ -vvvv --resolve mon-host.fr:80:127.0.0.1
 
 ## Module proxy et proxy_http
 
-Pour rediriger toutes les requêtes vers un site externe :
+Pour rediriger toutes les requêtes vers un site externe en utilisant `http` :
 
 ```apacheconf
     ProxyPass "/"  "https://postman-echo.com/get/"
     ProxyPassReverse "/"  "https://postman-echo.com/get/"
+```
+
+Pour utiliser `https`, ajouter :
+
+```apacheconf
+    SSLProxyEngine on
 ```
