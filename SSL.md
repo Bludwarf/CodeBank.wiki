@@ -1,0 +1,14 @@
+# Signature de certificat
+
+[post](https://stackoverflow.com/a/21340898/1655155)
+
+# Tester une connexion SSL
+
+Pour tester son certificat et sa clé privée clients : 
+
+```bash
+openssl s_client -connect server.com:443 \
+    -cert client.crt \
+    -key client.key \
+    -CAfile backend-ca.crt
+```
