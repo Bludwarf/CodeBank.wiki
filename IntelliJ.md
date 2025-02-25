@@ -28,6 +28,8 @@ if (__context__ instanceof PsiLiteralExpression) {
 }
 ```
 
+Plus d'exemples : https://github.com/picimako/intellij-inspections.
+
 Plus d'infos sur les inspections scriptées : https://ijnspector.wordpress.com/2019/05/21/script-filtering/.
 
 # Build IntelliJ vs Build Maven
