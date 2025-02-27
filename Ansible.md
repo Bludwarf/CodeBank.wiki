@@ -156,6 +156,26 @@ Avec certaines variables :
     VARIABLE_A_PASSER: valeur
 ```
 
+# Attendre la disponibilité d'une URL
+
+```yaml
+
+- name: Attente de la disponibilité de l'URL localhost:9200
+  uri:
+    url: 'http://localhost:9200/'
+    user: monUser
+    password: "{{MON_MOT_DE_PASSE}}"
+    return_content: yes
+    validate_certs: no
+    status_code:
+      - 200
+  until: uri_output.status == 200
+  retries: 30 # On attend 30 * 10 secondes soit 5 minutes
+  delay: 10 # secondes
+  register: uri_output
+  when: not ansible_check_mode # Cette tâche ne fonctionne pas en mode check
+```
+
 # Voir aussi
 
 - [Les mots-clés pour un Playbook](https://docs.ansible.com/ansible/latest/reference_appendices/playbooks_keywords.html)
