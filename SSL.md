@@ -12,3 +12,17 @@ openssl s_client -connect server.com:443 \
     -key client.key \
     -CAfile backend-ca.crt
 ```
+
+# Vérification
+
+Vérifier un certificat  :
+
+```bash
+openssl verify cert.pem
+```
+
+Afficher les détails d'un certificat :
+
+```bash
+openssl x509 -in cert.pem -noout -text
+```
