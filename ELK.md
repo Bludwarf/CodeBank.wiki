@@ -1,0 +1,23 @@
+# Scripted Fields
+
+Pour debug, on change le type en `Keyword` et on encapsule le code avec :
+
+```
+try {
+    // code
+} catch (Exception e) {
+    emit(e.toString());
+}
+```
+
+Garde si champ `message.keyword` existe et valué :
+
+```
+if (!doc.containsKey("message.keyword") || doc['message.keyword'].size() == 0) return;
+```
+
+Découper le champ `message.keyword` avec `;` :
+
+```
+doc['message.keyword'][0].splitOnToken(";");
+```
