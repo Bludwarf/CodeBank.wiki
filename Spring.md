@@ -168,4 +168,4 @@ Avec Spring Boot 2 on ne renvoie pas d'exception mais simplement null.
 
 # Voir aussi
 
-- [Spring](Spring)
+- [Hibernate](Hibernate)
