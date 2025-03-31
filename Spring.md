@@ -165,3 +165,7 @@ Avec Spring Boot 2 on ne renvoie pas d'exception mais simplement null.
 | Implémentation Hibernate       | org.hibernate.query.internal.AbstractProducedQuery#getSingleResult      | org.hibernate.proxy.AbstractLazyInitializer#initialize                      |
 | Exception lancée par Hibernate | javax.persistence.NoResultException                                     | jakarta.persistence.EntityNotFoundException                                 |
 | Résultat de Spring Data JPA    | Renvoie null                                                            | Relaie l'exception lancée par Hibernate                                     |
+
+# Voir aussi
+
+- [Spring](Spring)
