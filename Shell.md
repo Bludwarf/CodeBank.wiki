@@ -9,6 +9,7 @@ tail -f error_log_frparvm37955927_traducteur.log | grep --line-buffered 't_adres
 ```sh
 MOUNT="/bin/mount"
 basedir=`dirname $0`
+JAR_NAME=$(basename -- "$JAR_PATH")
 user=$(whoami)
 RETOUR=$?
 VAR=${!VARNAME} # Déclaration de variable avec un nom dynamique
