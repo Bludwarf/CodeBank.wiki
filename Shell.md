@@ -60,3 +60,21 @@ while IFS="" read -r line || [ -n "$line" ]; do
   done <"$file"
 ```
 [Source](https://stackoverflow.com/a/1521498/1655155).
+
+# Paramètres dans une fonction
+
+```bash
+  local OPTIND o save_jar_only
+  save_jar_only=false
+  while getopts ":j" o; do
+    case "${o}" in
+    j)
+      save_jar_only=true
+      ;;
+    *)
+      foo_usage
+      ;;
+    esac
+  done
+  shift $((OPTIND - 1))
+```
