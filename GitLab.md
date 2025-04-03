@@ -60,3 +60,7 @@ workflow:
 ```
 
 **Attention** : ne pas oublier `/**/*` si on souhaite inclure tous les sous-dossiers et leurs sous-dossiers et ainsi de suite.
+
+# Pipelines
+
+Quand on relance un job, les variables GitLab sont bien mises à jour.
