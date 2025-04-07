@@ -226,3 +226,12 @@ SELECT :{?param};
 ```
 
 [Doc](https://www.postgresql.org/docs/current/app-psql.html#APP-PSQL-INTERPOLATION)
+
+# Logs
+
+```sql
+ALTER DATABASE "your_database_name"
+SET log_statement = 'all';
+```
+
+[Source](https://serverfault.com/a/376888/589576) [Doc](https://www.postgresql.org/docs/current/runtime-config-logging.html#GUC-LOG-STATEMENT)
