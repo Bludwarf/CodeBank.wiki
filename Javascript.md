@@ -22,3 +22,7 @@ const queryParams = new URLSearchParams({
 | Export nommé      |                                     | `export {<expr> as <id>};`                                                    |
 | Import par défaut | `const <id> = require('./module');` | `import <expr> from "./module.js";`                                           |
 | Import nommé      |                                     | `import {<id>} from "./module.js";`                                           |
+
+# jsdoc
+
+[Type paramétré](https://github.com/google/closure-compiler/wiki/Generic-Types)
