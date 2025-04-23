@@ -4,6 +4,12 @@
 
 # Tester une connexion SSL
 
+Pour afficher le certificat serveur :
+
+```bash
+openssl s_client -showcerts -connect server.com:443
+```
+
 Pour tester son certificat et sa clé privée clients : 
 
 ```bash
