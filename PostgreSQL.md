@@ -28,6 +28,14 @@ FROM items
 WHERE item_id = 2;
 ```
 
+À partir d'une série nombre :
+
+```sql
+INSERT INTO target(id)
+SELECT generate_series
+FROM generate_series(1, 100); -- Série de nombre de 1 à 100
+```
+
 # DELETE + JOIN
 
 Avec une table :
