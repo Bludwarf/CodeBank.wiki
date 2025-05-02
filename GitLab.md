@@ -64,3 +64,7 @@ workflow:
 # Pipelines
 
 Quand on relance un job, les variables GitLab sont bien mises à jour.
+
+# Couverture de test
+
+TODO : reprendre la conf pour afficher la couverture de test dans les diffs d'une MR.
