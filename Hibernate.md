@@ -32,3 +32,23 @@ Pour configurer en `snake_case` avec Spring Data JPA >= 2.2.1 :
 spring.jpa.properties.hibernate.physical_naming_strategy=org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy
 ```
 [Source](https://vladmihalcea.com/hibernate-physical-naming-strategy/) [Source](https://stackoverflow.com/a/61891400/1655155)
+
+# Transaction silently rolled back (Spring)
+
+Erreur :
+
+```
+org.springframework.transaction.UnexpectedRollbackException: Transaction silently rolled back because it has been marked as rollback-only
+```
+
+Provoquée par la méthode `org.springframework.transaction.interceptor.TransactionAspectSupport#commitTransactionAfterReturning` dans laquelle on peut ajouter un point d'arrêt pour voir quelle méthode a créé la transaction.
+
+Pour détecter à quel moment la transaction est marquée `rollback-only` ajouter un point d'arrêt sur la méthode `org.hibernate.engine.transaction.internal.TransactionImpl#setRollbackOnly`. [source](https://stackoverflow.com/a/32585515/1655155)
+
+[Guide](https://vcfvct.wordpress.com/2016/12/15/spring-nested-transactional-rollback-only/).
+
+Une manière de corriger le problème est de créer un autre service/composant qui crée une nouvelle transaction isolée de la 1ère avec le code :
+
+```java
+@Transactional(propagation = Propagation.REQUIRES_NEW)
+```
