@@ -67,5 +67,7 @@ transactionTemplate.executeWithoutResult(status -> {
 });
 ```
 
+[Source](https://stackoverflow.com/a/3037041/1655155)
+
 [Doc Spring](https://docs.spring.io/spring-framework/docs/3.0.x/spring-framework-reference/html/transaction.html#transaction-programmatic)
 
