@@ -53,5 +53,19 @@ Une manière de corriger le problème est de créer un autre service/composant q
 @Transactional(propagation = Propagation.REQUIRES_NEW)
 ```
 
+On peut également créer une nouvelle transaction programmatiquement :
+
+```java
+val transactionTemplate = new TransactionTemplate(platformTransactionManager);
+transactionTemplate.setPropagationBehavior(TransactionDefinition.PROPAGATION_REQUIRES_NEW);
+transactionTemplate.executeWithoutResult(status -> {
+    try {
+        // Code qui nécessite une nouvelle transaction
+    } catch (Exception e) {
+        throw new RuntimeException(e);
+    }
+});
+```
+
 [Doc Spring](https://docs.spring.io/spring-framework/docs/3.0.x/spring-framework-reference/html/transaction.html#transaction-programmatic)
 
