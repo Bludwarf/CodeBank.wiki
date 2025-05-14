@@ -52,3 +52,6 @@ Une manière de corriger le problème est de créer un autre service/composant q
 ```java
 @Transactional(propagation = Propagation.REQUIRES_NEW)
 ```
+
+[Doc Spring](https://docs.spring.io/spring-framework/docs/3.0.x/spring-framework-reference/html/transaction.html#transaction-programmatic)
+
