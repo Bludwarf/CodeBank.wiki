@@ -245,3 +245,5 @@ SET log_statement = 'all';
 [Source](https://serverfault.com/a/376888/589576) [Doc](https://www.postgresql.org/docs/current/runtime-config-logging.html#GUC-LOG-STATEMENT)
 
 Si ça ne marche pas, modifier directement le paramètre dans la conf (postgresql.conf).
+
+Si ça ne marche toujours pas, on peut logger depuis Hibernate via Spring. Cf. [Hibernate](Hibernate#logs)
