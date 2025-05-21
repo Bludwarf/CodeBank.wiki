@@ -71,3 +71,12 @@ transactionTemplate.executeWithoutResult(status -> {
 
 [Doc Spring](https://docs.spring.io/spring-framework/docs/3.0.x/spring-framework-reference/html/transaction.html#transaction-programmatic)
 
+# Logs
+
+```properties
+# Pour logger les requêtes SQL
+logging.level.org.hibernate.SQL=DEBUG
+logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE
+```
+
+[Source](https://www.baeldung.com/sql-logging-spring-boot#2-via-loggers)
