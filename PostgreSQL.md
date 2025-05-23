@@ -247,3 +247,7 @@ SET log_statement = 'all';
 Si ça ne marche pas, modifier directement le paramètre dans la conf (postgresql.conf).
 
 Si ça ne marche toujours pas, on peut logger depuis Hibernate via Spring. Cf. [Hibernate](Hibernate#logs)
+
+# Stats
+
+<https://www.cybertec-postgresql.com/en/postgresql-detecting-slow-queries-quickly/>.
