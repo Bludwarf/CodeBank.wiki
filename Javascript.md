@@ -46,6 +46,12 @@ if (typeof module !== 'undefined') {
 
 # Test unitaire avec jest + jQuery
 
+````bash
+# https://jestjs.io/docs/tutorial-jquery
+# https://jestjs.io/docs/configuration#testenvironment-string
+npm install --save-dev jest-environment-jsdom
+```
+
 ```javascript
 /**
  * @jest-environment jsdom
