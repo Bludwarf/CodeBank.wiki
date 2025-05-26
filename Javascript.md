@@ -43,3 +43,26 @@ if (typeof module !== 'undefined') {
 # jsdoc
 
 [Type paramétré](https://github.com/google/closure-compiler/wiki/Generic-Types)
+
+# Test unitaire avec jest + jQuery
+
+```javascript
+/**
+ * @jest-environment jsdom
+ */
+
+const {readFileSync} = require("fs");
+window.$ = require('jquery');
+
+test(`maFonction`, () => {
+
+    loadPage('/issues/18704');
+    expect(maFonction).toEqual(monAttendu)
+
+})
+
+function loadPage(path) {
+    document.body.innerHTML = readFileSync('./test-resources/pages' + path + '.html').toString()
+}
+
+```
