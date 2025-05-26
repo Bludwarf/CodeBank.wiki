@@ -80,3 +80,9 @@ logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE
 ```
 
 [Source](https://www.baeldung.com/sql-logging-spring-boot#2-via-loggers)
+
+# Sources
+
+- Créateur de la requête SQL : hibernate-core-6.5.3.Final-sources.jar!/org/hibernate/query/sqm/internal/ConcreteSqmSelectQueryPlan.java:130
+- Logs `Hibernate: ` : `hibernate-core-6.5.3.Final-sources.jar!/org/hibernate/engine/jdbc/internal/StatementPreparerImpl.java:174 : jdbcServices.getSqlStatementLogger().logStatement( sql );`
+
