@@ -40,6 +40,8 @@ if (typeof module !== 'undefined') {
 ```
 [Source](https://stackoverflow.com/a/28066576/1655155)
 
+Encore une [autre manière](https://stackoverflow.com/a/55929736/1655155), qui nécessite de bien comprendre le [hoisting](https://stackoverflow.com/a/9467181/1655155).
+
 # jsdoc
 
 [Type paramétré](https://github.com/google/closure-compiler/wiki/Generic-Types)
