@@ -16,12 +16,14 @@ const queryParams = new URLSearchParams({
 
 # Modules
 
-|                   | NodeJS                              | [Mozilla](https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Modules) |
+|                   | NodeJS                              | [Mozilla](https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Modules) / ESM* |
 |-------------------|-------------------------------------|-------------------------------------------------------------------------------|
 | Export par défaut | `module.exports = <expr>;`          | `export default <expr>;`                                                      |
 | Export nommé      |                                     | `export {<expr> as <id>};`                                                    |
 | Import par défaut | `const <id> = require('./module');` | `import <expr> from "./module.js";`                                           |
 | Import nommé      |                                     | `import {<id>} from "./module.js";`                                           |
+
+* ESM : ES Modules : modules natifs à ECMAScript
 
 Pour inclure un fichier js standalone (sans gestion des modules) avec NodeJS :
 
