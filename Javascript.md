@@ -26,6 +26,8 @@ const queryParams = new URLSearchParams({
 | Import par défaut | `const <id> = require('./module');` | `import <expr> from "./module.js";`                                           |
 | Import nommé      |                                     | `import {<id>} from "./module.js";`                                           |
 
+## Standalone : option 1
+
 Pour inclure un fichier js standalone (sans gestion des modules) avec NodeJS :
 
 ```js
@@ -42,6 +44,22 @@ if (typeof module !== 'undefined') {
 }
 ```
 [Source](https://stackoverflow.com/a/28066576/1655155)
+
+## Standalone : option 2
+
+On peut également remplacer les déclarations par des expressions. Donc l'exemple de l'option 1 devient :
+
+```js
+require('./lib');
+```
+
+Avec lib.js :
+
+```js
+MaClasse = class {} // On a transformé la déclaration de fonction en expression fonctionnelle
+```
+
+## Standalone : option 3
 
 Encore une [autre manière](https://stackoverflow.com/a/55929736/1655155), qui nécessite de bien comprendre le [hoisting](https://stackoverflow.com/a/9467181/1655155).
 
