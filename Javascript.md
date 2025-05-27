@@ -23,7 +23,7 @@ const queryParams = new URLSearchParams({
 | Import par défaut | `const <id> = require('./module');` | `import <expr> from "./module.js";`                                           |
 | Import nommé      |                                     | `import {<id>} from "./module.js";`                                           |
 
-* ESM : ES Modules : modules natifs à ECMAScript
+\* ESM : ES Modules : modules natifs à ECMAScript
 
 Pour inclure un fichier js standalone (sans gestion des modules) avec NodeJS :
 
