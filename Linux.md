@@ -89,3 +89,12 @@ Cf. https://gist.github.com/Bludwarf/345f1668ee83f5df0975c392085d61cb.
 Processus killés par manque de mémoire : https://www.oracle.com/fr/technical-resources/articles/it-infrastructure/dev-oom-killer.html
 
 Ajustements : https://www.baeldung.com/linux/memory-overcommitment-oom-killer
+
+# Cron
+
+Tous les 1er lundi de chaque mois, à 6h :
+
+```
+0 6 */100,1-7 * MON
+```
+[Source](https://superuser.com/questions/428807/run-a-cron-job-on-the-first-monday-of-every-month)
