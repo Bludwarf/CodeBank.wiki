@@ -91,3 +91,15 @@ job:
   stage: nouveau-stage
   dependencies: anciennes-dependances
 ```
+
+Si on souhaite surcharger plusieurs jobs, on peut utiliser les ancres YAML :
+
+```yml
+# Surcharges des éléments
+.elements-overrides: &elements-overrides
+  stage: nouveau-stage
+
+# Surcharge des jobs
+job1: &elements-overrides
+job2: &elements-overrides
+```
