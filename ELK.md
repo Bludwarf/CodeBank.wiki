@@ -34,7 +34,7 @@ Exemple : récupérer un id dans une URL :
 ```java
 try {
     def content = doc['content.keyword'][0];
-    def m = /"\/v1\/accounts\/(.+?)"/.matcher(content);
+    def m = /"\/accounts\/(.+?)"/.matcher(content);
     if (m.find()) {
         emit(m.group(1));
     }
