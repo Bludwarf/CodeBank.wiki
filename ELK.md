@@ -2,7 +2,7 @@
 
 Pour debug, on change le type en `Keyword` et on encapsule le code avec :
 
-```
+```java
 try {
     emit(doc['content.keyword'][0]);
 } catch (Exception e) {
@@ -12,13 +12,13 @@ try {
 
 Garde si champ `message.keyword` existe et valué :
 
-```
+```java
 if (!doc.containsKey("message.keyword") || doc['message.keyword'].size() == 0) return;
 ```
 
 Découper le champ `message.keyword` avec `;` :
 
-```
+```java
 doc['message.keyword'][0].splitOnToken(";");
 ```
 
@@ -31,7 +31,7 @@ doc['message.keyword'][0].splitOnToken(";");
 
 Exemple : récupérer un id dans une URL :
 
-```
+```java
 try {
     def content = doc['content.keyword'][0];
     def m = /"\/v1\/accounts\/(.+?)"/.matcher(content);
