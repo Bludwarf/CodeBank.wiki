@@ -4,7 +4,7 @@ Pour debug, on change le type en `Keyword` et on encapsule le code avec :
 
 ```
 try {
-    // code
+    emit(doc['content.keyword'][0]);
 } catch (Exception e) {
     emit(e.toString());
 }
