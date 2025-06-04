@@ -100,6 +100,6 @@ Si on souhaite surcharger plusieurs jobs, on peut utiliser les ancres YAML :
   stage: nouveau-stage
 
 # Surcharge des jobs
-job1: &elements-overrides
-job2: &elements-overrides
+job1: *elements-overrides
+job2: *elements-overrides
 ```
