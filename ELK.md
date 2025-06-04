@@ -22,6 +22,7 @@ Découper le champ `message.keyword` avec `;` :
 doc['message.keyword'][0].splitOnToken(";");
 ```
 
+[Langage](https://www.elastic.co/guide/en/elasticsearch/reference/8.3/modules-scripting-painless.html)
 [Syntaxe](https://www.elastic.co/guide/en/elasticsearch/reference/8.3/modules-scripting-expression.html)
 
 ## RegEx
