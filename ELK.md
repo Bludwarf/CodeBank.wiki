@@ -23,4 +23,21 @@ doc['message.keyword'][0].splitOnToken(";");
 ```
 
 [Syntaxe](https://www.elastic.co/guide/en/elasticsearch/reference/8.3/modules-scripting-expression.html)
-[Expression Régulière](https://discuss.elastic.co/t/painless-scripted-fields-with-regex/121430)
+
+## RegEx
+
+[Forum](https://discuss.elastic.co/t/painless-scripted-fields-with-regex/121430)
+
+Exemple : récupérer un id dans une URL :
+
+```
+try {
+    def content = doc['content.keyword'][0];
+    def m = /"\/v1\/accounts\/(.+?)"/.matcher(content);
+    if (m.find()) {
+        emit(m.group(1));
+    }
+} catch (Exception e) {
+    emit(e.toString());
+}
+```
