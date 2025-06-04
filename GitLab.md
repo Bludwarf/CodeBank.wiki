@@ -68,3 +68,26 @@ Quand on relance un job, les variables GitLab sont bien mises à jour.
 # Couverture de test
 
 TODO : reprendre la conf pour afficher la couverture de test dans les diffs d'une MR.
+
+# Surcharge de jobs
+
+Si on souhaite changer uniquement certains attributs d'un job déjà existant, il suffit de le redéfinir et de spécifier uniquement les attributs à modifier. Exemple :
+
+```yml
+# Job déjà existant
+job:
+  stage: ancien-stage
+  dependencies: anciennes-dependances
+
+# Surcharge du job
+job:
+  stage: nouveau-stage
+```
+
+On pourra vérifier la "Configuration complète" suivante dans "Éditeur de pipeline" GitLab :
+
+```yml
+job:
+  stage: nouveau-stage
+  dependencies: anciennes-dependances
+```
