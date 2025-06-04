@@ -23,3 +23,4 @@ doc['message.keyword'][0].splitOnToken(";");
 ```
 
 [Syntaxe](https://www.elastic.co/guide/en/elasticsearch/reference/8.3/modules-scripting-expression.html)
+[Expression Régulière](https://discuss.elastic.co/t/painless-scripted-fields-with-regex/121430)
