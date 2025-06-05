@@ -104,6 +104,100 @@ job1: *elements-overrides
 job2: *elements-overrides
 ```
 
-# Voir aussi
+# Jest
 
-- [Pipeline avec Jest](https://gist.github.com/rishitells/3c4536131819cff4eba2c8ab5bbb4570)
+[Source](https://gist.github.com/rishitells/3c4536131819cff4eba2c8ab5bbb4570)
+
+`.gitlab-ci.yml` adapté :
+
+```yaml
+# Règles pour déclencher un pipeline
+.rules:
+  - &rule_only_next
+    if: $CI_COMMIT_BRANCH == "next"
+  - &rule_only_merge_request
+    if: $CI_PIPELINE_SOURCE == "merge_request_event"
+  - &rule_only_master
+    if: $CI_COMMIT_BRANCH == "master"
+
+workflow:
+  rules:
+    - *rule_only_merge_request
+    - *rule_only_next
+    - *rule_only_master
+
+variables:
+  CLI_VERSION: 8.2.14
+  # La version NPM est dépendante de node SASS donc il faut être prudent si vous modifiez cette version
+  NPM_VERSION: 6.14.4
+
+# Image docker utilisée par défaut pour les étapes
+default:
+  image: .../debian:bookworm-slim
+  cache: &default_cache
+    key: $CI_PROJECT_ID
+    paths:
+      - .npm/
+      - node_modules/
+  tags:
+    - ...
+  interruptible: true
+
+stages:
+  - test
+  - deploy
+
+test:
+  stage: test
+  extends: .build-app
+  script:
+    # Section build
+    - cat /etc/os-release
+    - echo "$CI_PROJECT_DIR"
+    - ls $CI_PROJECT_DIR
+    - rm -rf $CI_PROJECT_DIR/node_modules
+    - npm ci --prefer-offline
+
+    # Section test
+    - npm run test
+  coverage: /Statements\s+:\s+([\d\.]+)%/
+  artifacts:
+    reports:
+      junit: junit.xml
+      coverage_report:
+        coverage_format: cobertura
+        path: coverage/cobertura-coverage.xml
+    paths:
+      - coverage
+
+# Publication de la couverture de test dans GitLab Pages
+pages:
+  stage: deploy
+  dependencies:
+    - test
+  script:
+    - mkdir .public
+    - cp -r coverage/* .public
+    - mv .public public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - *rule_only_master
+```
+
+`jest.config.js` adapté :
+
+```json
+module.exports = {
+    "coverageReporters": [
+        "html", // Pour GitLab Pages
+        "text", // Pour plus de détails dans les logs du job dans GitLab CI
+        "text-summary", // Pour l'attribut "coverage" du job GitLab CI "test"
+        "cobertura", // Pour afficher la couverture du code modifié dans la Merge Request GitLab
+    ],
+    "reporters": [
+        "jest-junit", // Pour avoir le rapport des tests dans la Merge Request GitLab
+    ]
+}
+```
