@@ -188,7 +188,7 @@ pages:
 
 `jest.config.js` adapté :
 
-```json
+```js
 module.exports = {
     "coverageReporters": [
         "html", // Pour GitLab Pages
