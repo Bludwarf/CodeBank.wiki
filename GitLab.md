@@ -197,6 +197,7 @@ module.exports = {
         "cobertura", // Pour afficher la couverture du code modifié dans la Merge Request GitLab
     ],
     "reporters": [
+        "default", // Pour suivre l'exécution des tests dans les logs
         "jest-junit", // Pour avoir le rapport des tests dans la Merge Request GitLab
     ]
 }
