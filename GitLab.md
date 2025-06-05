@@ -103,3 +103,7 @@ Si on souhaite surcharger plusieurs jobs, on peut utiliser les ancres YAML :
 job1: *elements-overrides
 job2: *elements-overrides
 ```
+
+# Voir aussi
+
+- [Pipeline avec Jest](https://gist.github.com/rishitells/3c4536131819cff4eba2c8ab5bbb4570)
