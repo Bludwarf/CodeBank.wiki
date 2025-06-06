@@ -54,3 +54,11 @@ Modifier le Run Configuration pour utiliser le *Karma package* : `node_modules\@
 
 - [ ] Comment le définir dans les templates de *Run Configuration* ?
 
+# Database
+
+## Pictos
+
+- ![notNullable](https://github.com/user-attachments/assets/913e2643-e01f-4baa-a76e-eae1c890ee66) : notNullable
+- ![notNullable-indexed-pk](https://github.com/user-attachments/assets/f2c26de4-6525-43b0-8fa4-dedb2196c035) : notNullable-indexed-pk
+- ![nullable](https://github.com/user-attachments/assets/3df48592-b46c-4e39-b41f-d358748eceee) : nullable
+- ![nullable-indexed-fk](https://github.com/user-attachments/assets/2e43e477-53f6-455d-b808-876153ca0919) : nullable-indexed-fk
