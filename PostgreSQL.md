@@ -183,6 +183,14 @@ SELECT *
 FROM pg_stat_activity
 ```
 
+```sql
+-- Toutes les requêtes qui ont démarré il y a plus d'une minute
+SELECT *
+FROM pg_stat_activity
+where now() - query_start > '1 mins'
+ORDER BY query_start;
+```
+
 Supprimer des connexions :
 
 ```sql
