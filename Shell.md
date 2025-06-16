@@ -70,6 +70,13 @@ for file in $files; do
 done
 ```
 
+Si le chemin contient `**` : 
+
+```bash
+shopt -s globstar # Pour activer la recherche de fichier via **
+```
+[Source](https://askubuntu.com/a/1287138/941246)
+
 # Lecture de fichier
 
 Ligne par ligne :
