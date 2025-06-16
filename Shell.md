@@ -14,7 +14,12 @@ user=$(whoami)
 RETOUR=$?
 VAR=${!VARNAME} # Déclaration de variable avec un nom dynamique
 ESCAPED_MULTILINE="${MULTILINE//$'\n'/\\n}" # Échappement des sauts de ligne contenu dans une variable (uniquement le premier si / au lieu de //)
+"${*: -1}" # Dernier argument
+${*%${!#}} # Tous les arguments sauf le dernier
 ```
+
+[Source](https://stackoverflow.com/a/11217798/1655155)
+[Source](https://stackoverflow.com/a/33271194/1655155)
 
 Vérification de variables :
 
