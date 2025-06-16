@@ -251,3 +251,9 @@ Si ça ne marche toujours pas, on peut logger depuis Hibernate via Spring. Cf. [
 # Stats
 
 <https://www.cybertec-postgresql.com/en/postgresql-detecting-slow-queries-quickly/>.
+
+# Taille d'une table
+
+```sql
+SELECT pg_size_pretty(pg_total_relation_size('"schema"."table"'));
+```
