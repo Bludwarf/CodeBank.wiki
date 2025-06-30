@@ -176,6 +176,10 @@ Avec certaines variables :
   when: not ansible_check_mode # Cette tâche ne fonctionne pas en mode check
 ```
 
+# Chemins
+
+Ansible se comporte plutôt mal si on utilise des chemins relatifs qui sortent du dossier courant. Le plus simple est d'utiliser des chemins relatifs aux dossiers attendues (comme `files` ou `templates`). Même si on réutilise le rôle dans un rôle, dans un rôle, le chemin sera bien résolu.
+
 # Voir aussi
 
 - [Les mots-clés pour un Playbook](https://docs.ansible.com/ansible/latest/reference_appendices/playbooks_keywords.html)
