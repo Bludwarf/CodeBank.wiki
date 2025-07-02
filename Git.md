@@ -50,3 +50,12 @@ Si toujours bloqué :
 2. Vider le cache des Runners (aucun effet apparemment)
 3. Relancer le job
 4. Comment revenir à l'état nominal ?
+
+# Diff
+
+Pour comparer les modifications de deux commits (et pas les états comme le fait `git diff`) : 
+
+```bash
+diff <(git log -p -1 old_commits) <(git log -p -1 new_commits)
+```
+[Source](https://stackoverflow.com/a/17793943/1655155)
