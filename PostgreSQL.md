@@ -268,4 +268,4 @@ SELECT pg_size_pretty(pg_total_relation_size('"schema"."table"'));
 
 # bytea
 
-Tableau d'octets. Représente les octets sous forme hexadécimale majuscule. Pour le convertir en varchar, préfixer par `\x`.
+Tableau d'octets. Représente les octets sous forme hexadécimale majuscule, préfixée par `0x`. Pour le convertir en varchar, remplacer le préfixe par `\x`.
