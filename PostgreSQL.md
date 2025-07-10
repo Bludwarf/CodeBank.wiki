@@ -265,3 +265,7 @@ Si ça ne marche toujours pas, on peut logger depuis Hibernate via Spring. Cf. [
 ```sql
 SELECT pg_size_pretty(pg_total_relation_size('"schema"."table"'));
 ```
+
+# bytea
+
+Tableau d'octets. Représente les octets sous forme hexadécimale majuscule. Pour le convertir en varchar, préfixer par `\x`.
