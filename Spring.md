@@ -166,6 +166,11 @@ Avec Spring Boot 2 on ne renvoie pas d'exception mais simplement null.
 | Exception lancée par Hibernate | javax.persistence.NoResultException                                     | jakarta.persistence.EntityNotFoundException                                 |
 | Résultat de Spring Data JPA    | Renvoie null                                                            | Relaie l'exception lancée par Hibernate                                     |
 
+# Résolution de propriétés
+
+- [Solution la plus simple](https://stackoverflow.com/a/28070954/1655155) : On peut même plus simplement injecter un `Environment`
+- [Solution intéressante](https://stackoverflow.com/a/78432603/1655155)
+
 # Voir aussi
 
 - [Hibernate](Hibernate)
