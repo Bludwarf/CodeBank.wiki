@@ -77,6 +77,14 @@ FROM B
 WHERE A.id = B.id;
 ```
 
+# UPDATE jsonb
+
+```sql
+UPDATE A
+set json = json || '{"attribute": "newValue"}'
+where uuid IN ('1c0ea8fc-fb45-103f-8a26-9ddfe99d0dd2'); -- L'opérateur == semble poser problème
+```
+
 # JOIN avec "table constante"
 
 ```sql
