@@ -4,7 +4,7 @@ Doc : https://jinja.palletsprojects.com/en/3.0.x/templates/
 
 ## Conditions
 
-```jinja
+```jinja2
 {% if VAR is defined %}Si variable définie{% endif %}
 {% if VAR is defined and VAR %}Si variable définie et true{% endif %}
 ```
@@ -13,7 +13,7 @@ Doc : https://jinja.palletsprojects.com/en/3.0.x/templates/
 
 Pour ajouter des blocs séparés par une seule ligne (même si on les enchaîne) :
 
-```jinja
+```jinja2
     Bloc avant.
 
 {% if COND1 %}{%+ include 'template1.j2' +%}{% endif +%}
