@@ -14,6 +14,7 @@ Doc : https://jinja.palletsprojects.com/en/3.0.x/templates/
 Pour ajouter des blocs séparés par une seule ligne (même si on les enchaîne) :
 
 - [ ] TODO : ajoute systématiquement une nouvelle ligne pour chaque bloc conditionnel => faut-il ajouter une ligne vide dans les templates ?
+  - Même en remplaçant `+%}` par `%}` et en ajoutant deux lignes vides en fin de template
 
 ```jinja2
     Bloc avant.
