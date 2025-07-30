@@ -1,6 +1,6 @@
 # Jinja
 
-Doc : https://jinja.palletsprojects.com/en/3.0.x/templates/
+Tuto : https://jinja.palletsprojects.com/en/3.0.x/templates/
 
 ## Conditions
 
