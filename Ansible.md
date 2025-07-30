@@ -28,9 +28,9 @@ Pour ajouter des blocs séparés par une seule ligne (même si on les enchaîne)
 Exemple de template :
 
 ```jinja2
-(ligne vide au début)
+(avec ou sans ligne vide au début)
     Contenu indenté.
-(ligne vide à la fin)
+(avec ou sans ligne vide à la fin)
 ```
 
 # Variables
