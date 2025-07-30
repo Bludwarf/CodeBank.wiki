@@ -1,4 +1,26 @@
+# Jinja
+
 Doc : https://jinja.palletsprojects.com/en/3.0.x/templates/
+
+## Conditions
+
+```jinja
+{% if VAR is defined %}Si variable définie{% endif %}
+{% if VAR is defined and VAR %}Si variable définie et true{% endif %}
+```
+
+## Ajout conditionnel de bloc
+
+Pour ajouter des blocs séparés par une seule ligne (même si on les enchaîne) :
+
+```jinja
+    Bloc avant.
+
+{% if COND1 %}{%+ include 'template1.j2' +%}{% endif +%}
+{% if COND2 %}{%+ include 'template2.j2' +%}{% endif +%}
+
+    Bloc après.
+```
 
 # Variables
 
