@@ -98,3 +98,17 @@ Tous les 1er lundi de chaque mois, à 6h :
 0 6 */100,1-7 * MON
 ```
 [Source](https://superuser.com/questions/428807/run-a-cron-job-on-the-first-monday-of-every-month)
+
+# Telnet
+
+Une alternative à la commande bien connue :
+
+```shell
+telnet <host> <port>
+```
+
+Qui indique plus de détails, est celle-ci :
+
+```shell
+nc -zv <host> <port>
+```
