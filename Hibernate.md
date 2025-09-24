@@ -86,3 +86,6 @@ logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE
 - Créateur de la requête SQL : hibernate-core-6.5.3.Final-sources.jar!/org/hibernate/query/sqm/internal/ConcreteSqmSelectQueryPlan.java:130
 - Logs `Hibernate: ` : `hibernate-core-6.5.3.Final-sources.jar!/org/hibernate/engine/jdbc/internal/StatementPreparerImpl.java:174 : jdbcServices.getSqlStatementLogger().logStatement( sql );`
 
+# Voir aussi
+
+- [SimpleJpaRepositorySpy](../../blob/master/Java/Spring/JPA/SimpleJpaRepositorySpy.java) : pour capturer les requêtes HQL
