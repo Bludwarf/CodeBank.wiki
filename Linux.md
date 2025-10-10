@@ -80,6 +80,61 @@ Réglages :
 - `W` pour sauvegarder ces réglages
 - `i` pour afficher uniquement les processus actifs
 
+La charge affichée en haut à droite, indique plus ou moins le nombre de processeurs utilisés à 100 % sur les minutes écoulées (1, 5, 15).
+
+Exemple : `load average: 0,98, 3,65, 9,16` indique qu'on utilise 1 processeur entier sur la dernière minute et 9,16 sur les 15 dernières minutes.
+
+[Source](https://www.digitalocean.com/community/tutorials/load-average-in-linux)
+
+Voir la section `lscpu` ci-dessous.
+
+# lscpu
+
+```bash
+lscpu
+```
+
+Exemple pour une VM :
+
+```
+Architecture :                            x86_64
+  Mode(s) opératoire(s) des processeurs : 32-bit, 64-bit
+  Tailles des adresses:                   46 bits physical, 48 bits virtual
+  Boutisme :                              Little Endian
+Processeur(s) :                           1
+  Liste de processeur(s) en ligne :       0
+Identifiant constructeur :                GenuineIntel
+  Nom de modèle :                         Intel Xeon Processor (Cascadelake)
+    Famille de processeur :               6
+    Modèle :                              85
+    Thread(s) par cœur :                  1
+    Cœur(s) par socket :                  1
+    Socket(s) :                           1
+```
+
+Exemple pour un PC de dev :
+
+```
+Architecture:            x86_64
+  CPU op-mode(s):        32-bit, 64-bit
+  Address sizes:         39 bits physical, 48 bits virtual
+  Byte Order:            Little Endian
+CPU(s):                  8
+  On-line CPU(s) list:   0-7
+Vendor ID:               GenuineIntel
+  Model name:            Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz
+    CPU family:          6
+    Model:               142
+    Thread(s) per core:  2
+    Core(s) per socket:  4
+    Socket(s):           1
+```
+
+Pour rappel : 
+
+- `processor` : composant physique connecté à la carte mère
+- `core` : plusieurs sur un même processeur
+
 ## Écrire dans un fichier
 
 Cf. https://gist.github.com/Bludwarf/345f1668ee83f5df0975c392085d61cb.
