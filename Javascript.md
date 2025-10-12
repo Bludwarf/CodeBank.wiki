@@ -65,7 +65,7 @@ Encore une [autre manière](https://stackoverflow.com/a/55929736/1655155), qui n
 
 ## Standalone : build
 
-Réponse très intéressante sur le build : https://stackoverflow.com/a/58042841/1655155
+Réponses très intéressantes sur le build : https://stackoverflow.com/a/58042841/1655155 et https://stackoverflow.com/a/60175555/1655155
 
 # jsdoc
 
