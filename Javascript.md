@@ -45,6 +45,8 @@ if (typeof module !== 'undefined') {
 ```
 [Source](https://stackoverflow.com/a/28066576/1655155)
 
+Réponse très intéressante sur le build : https://stackoverflow.com/a/58042841/1655155
+
 ## Standalone : option 2
 
 On peut également remplacer les déclarations par des expressions. Donc l'exemple de l'option 1 devient :
