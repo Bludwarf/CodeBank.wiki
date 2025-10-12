@@ -45,8 +45,6 @@ if (typeof module !== 'undefined') {
 ```
 [Source](https://stackoverflow.com/a/28066576/1655155)
 
-Réponse très intéressante sur le build : https://stackoverflow.com/a/58042841/1655155
-
 ## Standalone : option 2
 
 On peut également remplacer les déclarations par des expressions. Donc l'exemple de l'option 1 devient :
@@ -64,6 +62,10 @@ MaClasse = class {} // On a transformé la déclaration de fonction en expressio
 ## Standalone : option 3
 
 Encore une [autre manière](https://stackoverflow.com/a/55929736/1655155), qui nécessite de bien comprendre le [hoisting](https://stackoverflow.com/a/9467181/1655155).
+
+## Standalone : build
+
+Réponse très intéressante sur le build : https://stackoverflow.com/a/58042841/1655155
 
 # jsdoc
 
