@@ -27,6 +27,12 @@ Vérification de variables :
 if [ -z "$VAR" ]; then echo "Chaîne vide"; exit 1; fi
 ```
 
+Autres conditions :
+
+```sh
+[[ $VAR == *"Sous chaîne"* ]]
+```
+
 # Aperçu de fichier
 
 Première ligne d'un fichier.
