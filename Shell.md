@@ -135,7 +135,7 @@ function pom_contains_version {
 }
 
 # Utilisation de la fonction
-if pom_contains_version "develop"; then
+if pom_contains_version "develop"; then # Il if se base sur le code retour de la fonction : $?
   # ...
 fi
 ```
