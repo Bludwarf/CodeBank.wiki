@@ -1,3 +1,12 @@
+# Usage
+
+```sh
+function usage() {
+  echo "ma_fonction <monParamètre1> <monParamètre2>" >&2
+  exit 1
+}
+```
+
 # Suivi d'un fichier de log avec grep
 
 ```sh
