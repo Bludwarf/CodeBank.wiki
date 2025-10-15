@@ -134,5 +134,5 @@ exit 1
 Détecter une erreur lors du dernier appel de fonction :
 
 ```sh
-if [ $? -ne 0 ]; then exit 2; fi
+if [ $? -ne 0 ]; then exit 1; fi
 ```
