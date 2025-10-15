@@ -121,3 +121,18 @@ while IFS="" read -r line || [ -n "$line" ]; do
   done
   shift $((OPTIND - 1))
 ```
+
+# Erreurs
+
+Lancer une erreur depuis une fonction :
+
+```sh
+echo "Impossible de trouver la version de develop sur GitLab" >&2
+exit 1
+```
+
+Détecter une erreur lors du dernier appel de fonction :
+
+```sh
+if [ $? -ne 0 ]; then exit 2; fi
+```
