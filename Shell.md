@@ -104,7 +104,9 @@ while IFS="" read -r line || [ -n "$line" ]; do
 ```
 [Source](https://stackoverflow.com/a/1521498/1655155).
 
-# Paramètres dans une fonction
+# Fonctions
+
+## Paramètres
 
 ```bash
   local OPTIND o save_jar_only
@@ -120,6 +122,22 @@ while IFS="" read -r line || [ -n "$line" ]; do
     esac
   done
   shift $((OPTIND - 1))
+```
+
+## Retour booléen
+
+Exemple avec une fonction qui teste si une chaîne apparaît dans un fichier :
+
+```sh
+# Déclaration de la fonction
+function pom_contains_version {
+  grep "<version>$1</version>" pom.xml --silent
+}
+
+# Utilisation de la fonction
+if pom_contains_version "develop"; then
+  # ...
+fi
 ```
 
 # Erreurs
