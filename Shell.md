@@ -124,6 +124,8 @@ while IFS="" read -r line || [ -n "$line" ]; do
 
 # Erreurs
 
+Dans les exemples, on renvoie un statut 1, mais tout nombre différent de 0 est possible.
+
 Lancer une erreur depuis une fonction :
 
 ```sh
