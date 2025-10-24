@@ -31,3 +31,5 @@ On peut ensuite démarrer le conteneur en faisant la correspondance avec un port
 ```bash
 docker run -d -p <portLocal>:<portConteneur> <image>
 ```
+
+On peut accéder au port depuis un navigateur du poste local, sans autre conf, même à travers WSL.
