@@ -154,7 +154,7 @@ Tous les 1er lundi de chaque mois, à 6h :
 ```
 [Source](https://superuser.com/questions/428807/run-a-cron-job-on-the-first-monday-of-every-month)
 
-# Telnet
+# Ports
 
 Une alternative à la commande bien connue :
 
@@ -166,4 +166,10 @@ Qui indique plus de détails, est celle-ci :
 
 ```shell
 nc -zv <host> <port>
+```
+
+Vérifier le processus qui écoute un certain port (exemple : "80") : 
+
+```shell
+netstat -ltnp | grep -w ':80'
 ```
