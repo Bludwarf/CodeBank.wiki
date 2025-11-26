@@ -213,6 +213,8 @@ Pour éviter de supprimer sa propre connexion, ajouter au WHERE :
 pid <> pg_backend_pid()
 ```
 
+Les transactions au statut `idle in transaction` sont bloquées dans une transaction qui n'a pas encore été commitée.
+
 # Liste des rôles d'un utilisateur
 
 ```sql
