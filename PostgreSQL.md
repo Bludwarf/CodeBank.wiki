@@ -213,7 +213,12 @@ Pour éviter de supprimer sa propre connexion, ajouter au WHERE :
 pid <> pg_backend_pid()
 ```
 
-Les transactions au statut `idle in transaction` sont bloquées dans une transaction qui n'a pas encore été commitée.
+Exemple : 
+
+| wait\_event\_type | wait\_event | state | Description |
+| :--- | :--- | :--- | :--- |
+| Client | ClientRead | idle in transaction | La requête s'est terminée, mais la transaction n'a pas encore été commitée |
+| Lock | transactionid | active | La requête est bloquée |
 
 # Liste des rôles d'un utilisateur
 
