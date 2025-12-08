@@ -42,6 +42,8 @@ Pour ne rien faire en cas de conflit (ligne déjà existante), ajouter :
 ON CONFLICT DO NOTHING
 ```
 
+Dans ce cas, les logs afficheront le même résultat qu'une ligne soit ajoutée ou non (NOTHING).
+
 # DELETE + JOIN
 
 Avec une table :
