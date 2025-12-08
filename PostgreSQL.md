@@ -39,7 +39,7 @@ FROM generate_series(1, 100); -- Série de nombre de 1 à 100
 Pour ne rien faire en cas de conflit (ligne déjà existante), ajouter :
 
 ```sql
-ON CONFLICT (id) DO NOTHING
+ON CONFLICT DO NOTHING
 ```
 
 # DELETE + JOIN
