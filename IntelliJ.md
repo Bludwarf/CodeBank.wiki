@@ -62,3 +62,7 @@ Modifier le Run Configuration pour utiliser le *Karma package* : `node_modules\@
 - ![notNullable-indexed-pk](https://github.com/user-attachments/assets/f2c26de4-6525-43b0-8fa4-dedb2196c035) : notNullable-indexed-pk
 - ![nullable](https://github.com/user-attachments/assets/3df48592-b46c-4e39-b41f-d358748eceee) : nullable
 - ![nullable-indexed-fk](https://github.com/user-attachments/assets/2e43e477-53f6-455d-b808-876153ca0919) : nullable-indexed-fk
+
+# Librairies JavaScript
+
+On peut créer une librairie qui ne contient que les DTO d'un projet.
