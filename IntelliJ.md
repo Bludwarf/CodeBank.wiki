@@ -65,4 +65,5 @@ Modifier le Run Configuration pour utiliser le *Karma package* : `node_modules\@
 
 # Librairies JavaScript
 
-On peut créer une librairie qui ne contient que les DTO d'un projet.
+Pour l'instant la manière la plus simple semble de créer un fichier `.d.ts` dans lequel on importe d'autres fichiers. On doit alors declarer chaque élément importés. Les éléments sont disponibles implicitement dans les fichiers du même dossier.
+
