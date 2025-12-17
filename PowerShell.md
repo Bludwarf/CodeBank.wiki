@@ -39,3 +39,13 @@ Modifier le fichier renvoyer par la commande :
 ```
 
 [source]((Get-PSReadlineOption).HistorySavePath)
+
+# Statut
+
+```powershell
+if (!$?) { exit } # Sort si la dernière commande a échoué (TODO : code d'erreur > 0 ?)
+if (!$?) { throw "Erreur" } # Idem mais avec exception
+```
+
+[Source](https://powershellcommands.com/powershell-exit-script) |
+[Source](https://powershellcommands.com/powershell-get-exit-code-of-last-command)
