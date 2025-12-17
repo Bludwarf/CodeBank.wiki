@@ -48,6 +48,8 @@ Activer le service *OpenSSH Authentication Agent*.
 
 # Désinstaller en tant qu'autre utilisateur
 
+## Si appli installé depuis le Windows Store
+
 Démarrer PowerShell en tant qu'autre utilisateur, puis rechercher le programme à désinstaller (exemple : "Edge") avec la commande :
 
 ```powershell
