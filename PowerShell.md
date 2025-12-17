@@ -49,3 +49,9 @@ if (!$?) { throw "Erreur" } # Idem mais avec exception
 
 [Source](https://powershellcommands.com/powershell-exit-script) |
 [Source](https://powershellcommands.com/powershell-get-exit-code-of-last-command)
+
+# Grep
+
+```
+cmd | Select-String "ma chaîne recherchée"
+```
