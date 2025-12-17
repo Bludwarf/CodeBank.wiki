@@ -46,6 +46,20 @@ Pour en ajouter un :
 
 Activer le service *OpenSSH Authentication Agent*.
 
+# Désinstaller en tant qu'autre utilisateur
+
+Démarrer PowerShell en tant qu'autre utilisateur, puis rechercher le programme à désinstaller (exemple : "Edge") avec la commande :
+
+```powershell
+Get-AppxPackage *Edge*
+```
+
+Noter le `PackageFullName`. Désinstaller avec la commande :
+
+```powershell
+Remove-AppxPackage -Package "Microsoft.MicrosoftEdge.Stable_127.0.2651.105_neutral__8wekyb3d8bbwe" -AllUsers
+```
+
 # Voir aussi
 
 - [IIS](IIS)
