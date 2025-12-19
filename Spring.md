@@ -19,8 +19,8 @@ https://gist.github.com/Bludwarf/5bd0acd470f426363d4006e62adc72c8
 Pour les requêtes SQL :
 
 ```properties
-spring.jpa.show-sql=true
-spring.jpa.properties.hibernate.format_sql=true
+logging.level.org.hibernate.SQL=DEBUG
+logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE
 ```
 [Source](https://gist.github.com/Bludwarf/5bd0acd470f426363d4006e62adc72c8)
 
