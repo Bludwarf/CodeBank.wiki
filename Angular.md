@@ -195,3 +195,49 @@ this.ngZone.runOutsideAngular(() => {
 ```
 
 - [ ] Différence entre `runOutsideAngular` et `run` ?
+
+# Migration
+
+## Erreur ERESOLVE
+
+Exemple d'erreur lors du début de la migration 10 -> 11 :
+
+```
+npm error code ERESOLVE
+npm error ERESOLVE could not resolve
+npm error
+npm error While resolving: cuetube@0.1.0
+npm error Found: @angular-devkit/build-angular@0.1002.4
+npm error node_modules/@angular-devkit/build-angular
+npm error   dev @angular-devkit/build-angular@"~0.1102.19" from the root project
+npm error
+npm error Could not resolve dependency:
+npm error dev @angular-devkit/build-angular@"~0.1102.19" from the root project
+npm error
+npm error Conflicting peer dependency: @angular/compiler-cli@11.2.14
+npm error node_modules/@angular/compiler-cli
+npm error   peer @angular/compiler-cli@"^11.0.0 || ^11.2.0-next" from @angular-devkit/build-angular@0.1102.19
+npm error   node_modules/@angular-devkit/build-angular
+npm error     dev @angular-devkit/build-angular@"~0.1102.19" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error C:\Users\MLA20849\AppData\Local\npm-cache\_logs\2025-12-12T16_35_53_260Z-eresolve-report.txt
+npm error A complete log of this run can be found in: C:\Users\MLA20849\AppData\Local\npm-cache\_logs\2025-12-12T16_35_53_260Z-debug-0.log
+```
+
+Le 1er bloc indique que la version installée (dans node_modules) (0.1002.4) ne correspond pas à la version demandée (par le package.json) (~0.1102.19) : 
+
+```
+npm error Found: @angular-devkit/build-angular@0.1002.4
+npm error node_modules/@angular-devkit/build-angular
+npm error   dev @angular-devkit/build-angular@"~0.1102.19" from the root project
+```
+
+Il y a donc un conflit de versions.
+
+La solution consiste donc à supprimer le dossier `node_modules` et le fichier `package-lock.json` puis refaire un `npm install`.
