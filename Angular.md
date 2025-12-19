@@ -242,4 +242,4 @@ Il y a donc un conflit de versions.
 
 La solution consiste donc à supprimer le dossier `node_modules` et le fichier `package-lock.json` puis refaire un `npm install`.
 
-Cf. [npm](npm).
+Cf. [npm](npm#erreurs-npm-install).
