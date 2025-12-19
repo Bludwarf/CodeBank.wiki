@@ -242,4 +242,6 @@ Il y a donc un conflit de versions.
 
 La solution consiste donc à supprimer le dossier `node_modules` et le fichier `package-lock.json` puis refaire un `npm install`.
 
+- [ ] Pour éviter le problème, devrait-on exécuter la migration Angular et Material via une seule commande ?
+
 [Guide](https://dev.to/gentritbiba/understanding-and-resolving-npm-dependency-conflicts-a-developers-guide-3c33)
