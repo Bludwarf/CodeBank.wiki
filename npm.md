@@ -19,14 +19,6 @@ npx npm-check
 
 Ajouter l'option `--lockfile-version 1` pour builder pour une ancienne version de Node (Node < 14? et npm < 7).
 
-# Erreurs npm install
+# Erreur ERESOLVE
 
-Exemple 1 :
-
-	npm error Could not resolve dependency:
-	npm error dev @angular-devkit/build-angular@"~0.1102.19" from the root project
-
-Tentatives :
-
-- Supprimer le dossier `node_modules/@angular-devkit/build-angular`
-- Supprimer le package-lock
+Cf. [Migration Angular](Angular#erreur-eresolve)
