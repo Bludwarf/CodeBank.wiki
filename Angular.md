@@ -249,4 +249,4 @@ La solution consiste donc à supprimer le dossier `node_modules` et le fichier `
 # Variables d'environnement sécurisées
 
 1. Mettre en place un système pour surcharger les environnements Angular par des variables d'environnements ([exemple](https://github.com/Bludwarf/cuetube/commit/3cee2cf25b99503b22b2f3470da2faff3f0af7bc))
-2. Ajouter la variable d'environnement côté CI/CD ([exemple](https://github.com/Bludwarf/cuetube/settings/environments/134764655/edit))
+2. Ajouter la variable d'environnement côté CI/CD ([exemple](https://github.com/Bludwarf/cuetube/settings/secrets/actions/))
