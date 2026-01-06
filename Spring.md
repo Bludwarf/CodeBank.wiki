@@ -178,6 +178,12 @@ Avec Spring Boot 2 on ne renvoie pas d'exception mais simplement null.
 - [Solution la plus simple](https://stackoverflow.com/a/28070954/1655155) : On peut même plus simplement injecter un `Environment`
 - [Solution intéressante](https://stackoverflow.com/a/78432603/1655155)
 
+# Custom Scope
+
+Suivre [l'article](https://medium.com/@AlexanderObregon/custom-bean-scopes-in-spring-boot-applications-d02dcf5b631d).
+
+**Attention** : bien utiliser `proxyMode = ScopedProxyMode.TARGET_CLASS` sur l'annotation `@Scope`, comme indiqué dans mon commentaire. Cf. [doc Spring](https://docs.spring.io/spring-framework/reference/core/beans/factory-scopes.html#beans-factory-scopes-other-injection). En effet, cela permet d'injecter un Proxy du Bean, qui peut ensuite être une instance différente déterminée par le Custom Scope. Sans cela, une instance serait directement injectée et son Scope serait donc celui du bean dans lequel il est injecté.
+
 # Voir aussi
 
 - [Hibernate](Hibernate)
