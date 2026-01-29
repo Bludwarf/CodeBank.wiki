@@ -58,6 +58,8 @@ Pour afficher le statut de la transaction courante liée au @Transactional :
 TransactionAspectSupport.currentTransactionStatus()
 ```
 
+Le nom de la transaction correspond au nom de la méthode qui l'a créée.
+
 # Jackson
 
 ## Dates
