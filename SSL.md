@@ -32,3 +32,7 @@ Afficher les détails d'un certificat :
 ```bash
 openssl x509 -in cert.pem -noout -text
 ```
+
+# Voir aussi
+
+- [Crypto](Crypto)
