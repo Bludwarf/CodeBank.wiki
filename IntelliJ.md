@@ -2,6 +2,14 @@
 
 Pour développer des plugins ou scripter certains inspections manuelles, on utilise des scripts Groovy qui ne sont pas documentés. Il existe un blog qui explique bien comment s'en sortir ici : https://ijnspector.wordpress.com/get-started/.
 
+## LivePlugin
+
+Une alternative consiste à utiliser LivePlugin], qui facilite grandement le debug et l'expérimentation.
+
+Pour découvrir la lib Intellij (PSI), on peut logger des éléments avec println et vérifier les logs de l'IDE (menu Help).
+
+On peut également s'en servir pour créer des inspections scriptées (faire attention aux logs, pour détecter si elle plante l'analyse). Cf. template inspection.
+
 ## Exemples d'inspections scriptées
 
 Méthode sans paramètre "authorization" :
