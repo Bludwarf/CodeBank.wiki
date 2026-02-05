@@ -8,7 +8,7 @@ Une alternative consiste à utiliser LivePlugin], qui facilite grandement le deb
 
 Pour découvrir la lib Intellij (PSI), on peut logger des éléments avec println et vérifier les logs de l'IDE (menu Help).
 
-On peut également s'en servir pour créer des inspections scriptées (faire attention aux logs, pour détecter si elle plante l'analyse). Cf. template inspection.
+On peut également s'en servir pour créer des inspections scriptées (faire attention aux logs, pour détecter si elle plante l'analyse). Cf. Menu ajout de script > `Kotlin examples` > `java-inspection`.
 
 ## Exemples d'inspections scriptées
 
