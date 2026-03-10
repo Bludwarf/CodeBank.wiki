@@ -92,6 +92,20 @@ public class JacksonConfig {
 
 On peut également définir des `MappingJackson2HttpMessageConverter` (cf. [article](https://www.baeldung.com/spring-boot-customize-jackson-objectmapper#3-mappingjackson2httpmessageconverter)).
 
+On peut aussi définir un `SimpleModule` de cette manière :
+
+```java
+@Component
+public class DateModule extends SimpleModule {
+
+    public DateModule(final DateFormat dateFormat) {
+        addSerializer(Date.class, new DateSerializer(dateFormat));
+        addDeserializer(Date.class, new DateDeserializer(dateFormat));
+    }
+
+}
+```
+
 # Spécifications des properties
 
 Si aucune source pour décrire les properties n'est disponible, on peut en spécifier une dans le fichier `META-INF/additional-spring-configuration-metadata.json`. Exemple : 
