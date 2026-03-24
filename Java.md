@@ -40,7 +40,7 @@ Lancer le programme Java avec les paramètres JVM suivants :
 -Djavax.net.ssl.trustStorePassword=changeit
 ```
 
-**Attention** : il semblerait que le fait de préciser un trustStore spécifique remplace l'utilisation du keyStore de la JRE...
+**Attention** : il semblerait que le fait de préciser un trustStore spécifique remplace l'utilisation du keyStore de la JRE... Et ce, même si le fichier est introuvable ! De plus, il faut faire attention si le répertoire home de l'utilisateur qui lance un `service unit` (systemctl) n'existe pas. Cela peut perturber le chargement du keystore.
 
 # Dates
 
