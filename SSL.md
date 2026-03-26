@@ -33,6 +33,14 @@ Afficher les détails d'un certificat :
 openssl x509 -in cert.pem -noout -text
 ```
 
+Afficher le numéro de série d'un certificat :
+
+```bash
+openssl x509 -in cert.pem -noout -text -serial
+# Exemple de résultat :
+# serial=1137247333288D174800C21EDF23A9D1B31E7843
+```
+
 # Voir aussi
 
 - [Crypto](Crypto)
