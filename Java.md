@@ -8,7 +8,7 @@ Ajouter un certificat au keystore :
 keytool -importcert -trustcacerts -file ~/monCertif.cer -alias monAlias -noprompt -keystore "/usr/lib/jvm/jre7/lib/security/cacerts" -storepass changeit
 ```
 
-Vérifier la présence d'un certificat via son numéro de série (celui affiché dans Windows) (cf. [page SSL](https://github.com/Bludwarf/CodeBank/wiki/SSL) pour le numéro de série OpenSSL) :
+Vérifier la présence d'un certificat via son numéro de série (celui affiché dans Windows) (cf. [page SSL](https://github.com/Bludwarf/CodeBank/wiki/SSL#v%C3%A9rification) pour le numéro de série OpenSSL) :
 
 ```
 #                                                             ←——— Chemin du magasin ——→             ←————— Numéro de série recherché ——————→
