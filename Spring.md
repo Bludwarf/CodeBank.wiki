@@ -106,6 +106,16 @@ public class DateModule extends SimpleModule {
 }
 ```
 
+# Format des properties
+
+On ne peut pas commenter en fin de ligne :
+
+```
+key=value # Comment
+```
+
+Dans cette exemple, `key` vaut `"value # Comment"`.
+
 # Spécifications des properties
 
 Si aucune source pour décrire les properties n'est disponible, on peut en spécifier une dans le fichier `META-INF/additional-spring-configuration-metadata.json`. Exemple : 
