@@ -240,7 +240,7 @@ npm error   dev @angular-devkit/build-angular@"~0.1102.19" from the root project
 
 Il y a donc un conflit de versions.
 
-La solution consiste donc à supprimer la dépendance dans le dossier `node_modules` et supprimer le fichier `package-lock.json` puis refaire un `npm install`.
+La solution consiste donc à supprimer la dépendance dans le dossier `node_modules` et supprimer le fichier `package-lock.json` puis retenter la migration.
 
 - [ ] Pour éviter le problème, devrait-on exécuter la migration Angular et Material via une seule commande ?
 
