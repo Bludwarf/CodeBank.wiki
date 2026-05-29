@@ -6,6 +6,7 @@ git config --global user.email bludwarf@gmail.com
 git config --global rebase.autosquash true
 git config --global pull.rebase true
 git config --global core.autocrlf true
+git config --system core.longpaths true
 ```
 
 Modifs pour du pro :
