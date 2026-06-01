@@ -37,7 +37,7 @@ spring.jpa.properties.hibernate.physical_naming_strategy=org.hibernate.boot.mode
 
 Attention aux transactions imbriquées, il faut s'assurer que les entités sont bien refresh avant de retourner dans la transaction parente.
 
-Pour cela on appelle l'`EntityManager`
+Pour cela on appelle l'`EntityManager` :
 
 ```
 save()    Marque l'entité comme dirty
