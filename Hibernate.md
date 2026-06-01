@@ -33,6 +33,17 @@ spring.jpa.properties.hibernate.physical_naming_strategy=org.hibernate.boot.mode
 ```
 [Source](https://vladmihalcea.com/hibernate-physical-naming-strategy/) [Source](https://stackoverflow.com/a/61891400/1655155)
 
+# Transaction imbriquées
+
+Attention aux transactions imbriquées, il faut s'assurer que les entités sont bien refresh avant de retourner dans la transaction parente :
+
+```
+save()    Marque l'entité comme dirty
+flush()   Exécute le SQL UPDATE en DB
+refresh() Relit la DB → @Formula calculées (uniquement si on manipule un objet déclaré commun entre les deux transactions)
+clear()   Vide entièrement le contexte de persistance. Les entités deviennent détachées.
+```
+
 # Transaction silently rolled back (Spring)
 
 Erreur :
