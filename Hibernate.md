@@ -46,7 +46,7 @@ refresh() Relit la DB → @Formula calculées (uniquement si on manipule un obje
 clear()   Vide entièrement le contexte de persistance. Les entités deviennent détachées.
 ```
 
-Pour savoir si une entité est détachée :
+Pour savoir si une entité est non détachée :
 
 ```java
 entityManager.contains(entity);
