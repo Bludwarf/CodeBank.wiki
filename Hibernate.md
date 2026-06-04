@@ -52,6 +52,12 @@ Pour savoir si une entité est non détachée :
 entityManager.contains(entity);
 ```
 
+Pour avoir le nom de la transaction courante (en général, le nom qualifié de la méthode qui l'a créée) :
+
+```java
+TransactionSynchronizationManager.getCurrentTransactionName();
+```
+
 # Transaction silently rolled back (Spring)
 
 Erreur :
