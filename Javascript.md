@@ -99,3 +99,16 @@ function loadPage(path) {
 }
 
 ```
+
+# Fetch
+
+Récupérer un asset :
+
+```javascript
+/**
+ * @param assetPath {string} chemin relatif au dossier <code>assets</code>, sans séparateur en préfixe
+ */
+export function fetchAssetFile(assetPath) {
+    return fetch(`${document.baseURI}assets/${assetPath}`)
+}
+```
