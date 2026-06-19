@@ -144,6 +144,20 @@ FROM table_name
 WINDOW w AS (PARTITION BY c1 ORDER BY c2);
 ```
 
+# EXISTS
+
+```postgreqsl
+-- Plus performant que IN
+-- On filtre les résultats
+SELECT *
+FROM table
+WHERE EXISTS (
+    SELECT 1
+    FROM garder
+    WHERE garder.id = table.id
+)
+```
+
 # NOT EXISTS
 
 ```sql
