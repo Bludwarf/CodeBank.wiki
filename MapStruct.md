@@ -12,3 +12,14 @@ Si on ne souhaite pas prendre en compte les builders Lombok dans MapStruct, il f
 ```java
 @Mapper(builder = @Builder(disableBuilder = true))
 ```
+
+# Conflits avec Lombok
+
+```xml
+<!-- Pour éviter les conflits entre Lombok et MapStruct (typiquement boolean/Boolean) -->
+<path>
+    <groupId>org.projectlombok</groupId>
+    <artifactId>lombok-mapstruct-binding</artifactId>
+    <version>0.2.0</version>
+</path>
+```
