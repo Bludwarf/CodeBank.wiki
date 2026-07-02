@@ -106,6 +106,33 @@ logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE
 
 [Source](https://www.baeldung.com/sql-logging-spring-boot#2-via-loggers)
 
+# Mapping avec enum
+
+Pour mapper un enum côté Java avec un VARCHAR côté BDD.
+
+## Solution 1
+
+Si le nom de l'enum correspond exactement à la valeur en BDD :
+
+```java
+@Enumerated(EnumType.STRING)
+private MonEnum monChamp;
+```
+
+## Solution 2
+
+Si on veut séparer nom de l'enum et valeur en BDD :
+
+1. Faire un enum avec une valeur String
+2. Ajouter un convertisseur
+
+```java
+@Converter(autoApply = true)
+public class MonEnumConverter implements AttributeConverter<MonEnum, String> {
+    // ...
+}
+```
+
 # Sources
 
 - Créateur de la requête SQL : hibernate-core-6.5.3.Final-sources.jar!/org/hibernate/query/sqm/internal/ConcreteSqmSelectQueryPlan.java:130
