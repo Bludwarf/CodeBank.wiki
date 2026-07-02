@@ -136,6 +136,14 @@ public class MonEnumConverter implements AttributeConverter<MonEnum, String> {
 }
 ```
 
+Attention, pour un champ annotée `@Id` ou `@Version` il faut indiquer explicitement le *Converter* à utiliser avec :
+
+```java
+@Id
+@Convert(converter = MonEnumConverter.class)
+private MonEnum id;
+```
+
 # Voir aussi
 
 - [SimpleJpaRepositorySpy](../../blob/master/Java/Spring/JPA/SimpleJpaRepositorySpy.java) : pour capturer les requêtes HQL
