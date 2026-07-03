@@ -160,14 +160,20 @@ public long nextValueFor(long id) {
 }
 ```
 
-Côté CrudRepository :
+Côté CrudRepository (interface) :
 
 ```java
 @Lock(LockModeType.PESSIMISTIC_WRITE) // Correspond à une requête SQL du type `SELECT ... FOR UPDATE` : prend un verrou jusqu'à la fin de la transaction
-default PosixRangeDao requireById(long id) {
+Optional<Entity> findById(long id);
+
+/// Rien à voir avec le lock : on veut juste s'assurer que l'entité existe
+@Nonnull
+default Entity requireById(long id) {
     return findById(id).orElseThrow();
 }
 ```
+
+**Attention** : poser un `@Lock` sur une méthode non-abstraite n'a aucun effet !
 
 # Voir aussi
 
