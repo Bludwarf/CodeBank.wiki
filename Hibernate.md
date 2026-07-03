@@ -163,7 +163,7 @@ public long nextValueFor(long id) {
 Côté CrudRepository :
 
 ```java
-@Lock(LockModeType.PESSIMISTIC_WRITE)
+@Lock(LockModeType.PESSIMISTIC_WRITE) // Correspond à une requête SQL du type `SELECT ... FOR UPDATE` : prend un verrou jusqu'à la fin de la transaction
 default PosixRangeDao requireById(long id) {
     return findById(id).orElseThrow();
 }
