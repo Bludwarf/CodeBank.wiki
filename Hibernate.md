@@ -144,6 +144,31 @@ Attention, pour un champ annotée `@Id` ou `@Version` il faut indiquer explicite
 private MonEnum id;
 ```
 
+# Verrou
+
+Pour empêcher des lectures et écritures d'une valeur en parallèle.
+
+Côté service, on démarrer une nouvelle transaction, pour que chaque thread voie un état à jour de la BDD :
+
+```java
+@Transactional(propagation = Propagation.REQUIRES_NEW)
+public long nextValueFor(long id) {
+    val entity = repo.requireById(id);
+    val value = entity.nextValue();
+    repo.save(entity);
+    return value;
+}
+```
+
+Côté CrudRepository :
+
+```java
+@Lock(LockModeType.PESSIMISTIC_WRITE)
+default PosixRangeDao requireById(long id) {
+    return findById(id).orElseThrow();
+}
+```
+
 # Voir aussi
 
 - [SimpleJpaRepositorySpy](../../blob/master/Java/Spring/JPA/SimpleJpaRepositorySpy.java) : pour capturer les requêtes HQL
