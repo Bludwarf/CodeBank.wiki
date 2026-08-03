@@ -8,3 +8,5 @@
 # Liens
 
 - https://awesome-copilot.github.com/
+- https://www.skills.sh/
+
