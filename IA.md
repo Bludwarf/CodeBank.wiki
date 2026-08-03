@@ -4,9 +4,15 @@
 - **Tool** : Fonction qui réalise une tâche **technique** spécifique (comme une API via MCP)
 - **MCP** (Model Context Protocol) : protocole client-serveur basé sur JSON-RPC 2.0 pour appeler des fonctions (*tools*)
 - **Skill** : Savoir utiliser les *Tools* pour réaliser une tâche plus complexe : “composable resources for Claude, transforming general-purpose agents into specialized agents.”
+- **System prompt**
 
 # Liens
 
 - https://awesome-copilot.github.com/
 - https://www.skills.sh/
+- https://agentskills.io/home
+
+## Vidéos
+
+- https://www.youtube.com/watch?v=MJopGwDS4d8
 
