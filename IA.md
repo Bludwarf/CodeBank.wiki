@@ -1,7 +1,10 @@
-# Agent
+# Termes
 
-Boucle réflexion via modèle, appel d'outils et vérification.
+- **Agent** : Boucle de réflexion via modèle, appel d'outils et vérification.
+- **Tool** : Fonction qui réalise une tâche **technique** spécifique (comme une API via MCP)
+- **MCP** (Model Context Protocol) : protocole client-serveur basé sur JSON-RPC 2.0 pour appeler des fonctions (*tools*)
+- **Skill** : Savoir utiliser les *Tools* pour réaliser une tâche plus complexe : “composable resources for Claude, transforming general-purpose agents into specialized agents.”
 
-# Skills
+# Liens
 
-- [ ] Diff entre outil/tool et Skills ? Tous les deux utilisent MCP ?
+- https://awesome-copilot.github.com/
