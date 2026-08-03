@@ -14,5 +14,5 @@
 
 ## Vidéos
 
-- https://www.youtube.com/watch?v=MJopGwDS4d8
+- [Spécialisez vos Agents avec les Skills](https://www.youtube.com/watch?v=MJopGwDS4d8)
 
