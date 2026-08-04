@@ -26,6 +26,8 @@ const queryParams = new URLSearchParams({
 | Import par défaut | `const <id> = require('./module');` | `import <expr> from "./module.js";`                                           |
 | Import nommé      |                                     | `import {<id>} from "./module.js";`                                           |
 
+Dans le package.json, on peut également fournir l'attribut type : "module" ou "commonjs".
+
 ## Standalone : option 1
 
 Pour inclure un fichier js standalone (sans gestion des modules) avec NodeJS :
