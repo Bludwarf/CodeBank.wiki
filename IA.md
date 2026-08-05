@@ -6,6 +6,14 @@
 - **Skill** : Savoir utiliser les *Tools* pour réaliser une tâche plus complexe : “composable resources for Claude, transforming general-purpose agents into specialized agents.”
 - **System prompt**
 
+# Commandes
+
+Ajouter le skill `redmine-cli` via npm :
+
+```bash
+npx skills add aarondpn/redmine-cli
+```
+
 # Liens
 
 - https://awesome-copilot.github.com/
