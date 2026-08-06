@@ -250,3 +250,23 @@ La solution consiste donc à supprimer la dépendance dans le dossier `node_modu
 
 1. Mettre en place un système pour surcharger les environnements Angular par des variables d'environnements ([exemple](https://github.com/Bludwarf/cuetube/commit/1dc95d1c698874b8b3d4b7238fe033265d38bc66))
 2. Ajouter les secrets correspondants côté CI/CD ([exemple](https://github.com/Bludwarf/cuetube/settings/secrets/actions/)) ([doc](https://docs.github.com/fr/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#using-secrets-in-a-workflow))
+
+# Données de navigation
+
+| Méthode | Source de la donnée | Survit au refresh | Fonctionne en deep-link | Visible dans l'URL | Accessible hors constructeur |
+|---|---|---|---|---|---|
+| `ActivatedRouteSnapshot.data` | Config de route statique (`data: {...}`) | ✅ | ✅ | ❌ | ✅ |
+| `resolve` (Resolvers) | Fonction async exécutée avant activation, alimente `.data` | ✅ | ✅ | ❌ | ✅ |
+| `getCurrentNavigation().extras.state` | Passé impérativement via `navigate(..., { state })` | ❌ | ❌ | ❌ | ❌ (seulement dans le constructeur) |
+| `history.state` / `Location.getState()` | Même state que ci-dessus, lu autrement | ❌ | ❌ | ❌ | ✅ |
+| `ActivatedRoute.paramMap` | Paramètres de route (`:id`) | ✅ | ✅ | ✅ | ✅ |
+| `ActivatedRoute.queryParamMap` | Query params (`?foo=bar`) | ✅ | ✅ | ✅ | ✅ |
+| `withComponentInputBinding()` | Bind auto de params/queryParams/data vers `@Input()` | ✅ | ✅ | ✅ (selon la source) | ✅ |
+| Matrix params (`;param=value`) | Segment d'URL, via `paramMap` | ✅ | ✅ | ✅ | ✅ |
+| Service partagé / store | État applicatif, hors router | Dépend de l'implémentation | ❌ (pas lié au router) | ❌ | ✅ |
+
+Pour choisir rapidement :
+
+- Donnée qui doit survivre à un refresh ou être partageable → `data` de route, `resolve`, params/queryParams.
+- Donnée volatile, sensible ou complexe (objet non sérialisable en URL) transmise entre deux vues dans la même session → `state` de navigation ou service partagé.
+- Donnée qui doit être prête avant l'affichage du composant → `resolve`.
