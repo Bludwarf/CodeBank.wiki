@@ -253,17 +253,26 @@ La solution consiste donc à supprimer la dépendance dans le dossier `node_modu
 
 # Données de navigation
 
-| Méthode | Source de la donnée | Survit au refresh | Fonctionne en deep-link | Visible dans l'URL | Accessible hors constructeur | Traverse une redirection vers une autre route |
-|---|---|---|---|---|---|---|
-| `ActivatedRouteSnapshot.data` | Config de route statique (`data: {...}`) | ✅ | ✅ | ❌ | ✅ | ❌ |
-| `resolve` (Resolvers) | Fonction async exécutée avant activation, alimente `.data` | ✅ | ✅ | ❌ | ✅ | ❌ |
-| `getCurrentNavigation().extras.state` | Passé impérativement via `navigate(..., { state })` | ❌ | ❌ | ❌ | ❌ (seulement dans le constructeur) | ✅ |
-| `history.state` / `Location.getState()` | Même state que ci-dessus, lu autrement | ❌ | ❌ | ❌ | ✅ | ✅ |
-| `ActivatedRoute.paramMap` | Paramètres de route (`:id`) | ✅ | ✅ | ✅ | ✅ | ❌ |
-| `ActivatedRoute.queryParamMap` | Query params (`?foo=bar`) | ✅ | ✅ | ✅ | ✅ | ❌ |
-| `withComponentInputBinding()` | Bind auto de params/queryParams/data vers `@Input()` | ✅ | ✅ | ✅ (selon la source) | ✅ | ❌ |
-| Matrix params (`;param=value`) | Segment d'URL, via `paramMap` | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Service partagé / store | État applicatif, hors router | Dépend de l'implémentation | ❌ (pas lié au router) | ❌ | ✅ | ✅ (indépendant du router) |
+| Méthode                                 | Source de la donnée                                        | Liée au routeur* | Visible dans l'URL  | Accessible hors constructeur |
+|-----------------------------------------|------------------------------------------------------------|------------------|---------------------|------------------------------|
+| `ActivatedRouteSnapshot.data`           | Config de route statique (`data: {...}`)                   | ✅                | ❌                   | ✅                            |
+| `resolve` (Resolvers)                   | Fonction async exécutée avant activation, alimente `.data` | ✅                | ❌                   | ✅                            |
+| `getCurrentNavigation().extras.state`   | Passé impérativement via `navigate(..., { state })`        | ❌                | ❌                   | ❌                            |
+| `history.state` / `Location.getState()` | Même state que ci-dessus, lu autrement                     | ❌                | ❌                   | ✅                            |
+| `ActivatedRoute.paramMap`               | Paramètres de route (`:id`)                                | ✅                | ✅                   | ✅                            |
+| `ActivatedRoute.queryParamMap`          | Query params (`?foo=bar`)                                  | ✅                | ✅                   | ✅                            |
+| `withComponentInputBinding()`           | Bind auto de params/queryParams/data vers `@Input()`       | ✅                | ✅ (selon la source) | ✅                            |
+| Matrix params (`;param=value`)          | Segment d'URL, via `paramMap`                              | ✅                | ✅                   | ✅                            |
+| Service partagé / store                 | État applicatif, hors router                               | ❌                | ❌                   | ✅                            |
+
+\* Colonne "Liée au routeur" :
+
+- ✅ : **Ancrées à l'URL/la config de route** (`data`, `resolve`, `params`, `withComponentInputBinding`)
+- ✅ : Deep-link / Refresh OK : cette donnée est reconstructible depuis l'URL seule.
+- ✅ : **Recalculées à l'identique** à chaque activation, peu importe comment on est arrivé.
+- ❌ : **Ancrées à l'événement de transition** (`state`, service partagé)
+- ❌ : N'existent que le temps d'une navigation précise (rien en deep-link, pas de navigation préalable)
+- ❌ : Seul canal capable de transporter une donnée d'une route à une autre lors d'une redirection.
 
 Pour choisir rapidement :
 
