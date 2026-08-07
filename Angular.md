@@ -263,7 +263,7 @@ La solution consiste donc à supprimer la dépendance dans le dossier `node_modu
 | `ActivatedRoute.queryParamMap`          | Query params (`?foo=bar`)                                  | ✅                | ✅                   | ✅                            |
 | `withComponentInputBinding()`           | Bind auto de params/queryParams/data vers `@Input()`       | ✅                | ✅ (selon la source) | ✅                            |
 | Matrix params (`;param=value`)          | Segment d'URL, via `paramMap`                              | ✅                | ✅                   | ✅                            |
-| Service partagé / store                 | État applicatif, hors router                               | ❌                | ❌                   | ✅                            |
+| Service partagé / store                 | État applicatif, hors router                               | ❌*               | ❌                   | ✅                            |
 
 \* Colonne "Liée au routeur" :
 
@@ -273,6 +273,7 @@ La solution consiste donc à supprimer la dépendance dans le dossier `node_modu
 - ❌ : **Ancrées à l'événement de transition** (`state`, service partagé)
 - ❌ : N'existent que le temps d'une navigation précise (rien en deep-link, pas de navigation préalable)
 - ❌ : Seul canal capable de transporter une donnée d'une route à une autre lors d'une redirection.
+- ❌* : Exception "Service partagé / store" : Survit au refresh si `sessionStorage`/`localStorage` (mais pas de deep-link)
 
 Pour choisir rapidement :
 
