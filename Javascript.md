@@ -22,9 +22,11 @@ const queryParams = new URLSearchParams({
 | Extensions NodeJS | *.js ou *.cjs                       | *.mjs                                                                         |
 | Type package.json |                                     | `'module'`                                                                    |
 | Export par défaut | `module.exports = <expr>;`          | `export default <expr>;`                                                      |
-| Export nommé      |                                     | `export {<expr> as <id>};`                                                    |
+| Export nommé      | `module.exports = {<expr>}`         | `export {<expr>};`                                                            |
+| Export renommé    | `module.exports = {<id>: <expr>}`   | `export {<expr> as <id>};`                                                    |
 | Import par défaut | `const <id> = require('./module');` | `import <expr> from "./module.js";`                                           |
-| Import nommé      |                                     | `import {<id>} from "./module.js";`                                           |
+| Import nommé      | `const {<id>} = require('./module');` | `import {<id>} from "./module.js";`                                         |
+| Import renommé    | `const {<id>: <expr>} = require('./module');` | `import {<expr> as <id>} from "./module.js";`                       |
 
 Dans le package.json, on peut également fournir l'attribut type : "module" ou "commonjs".
 
