@@ -20,7 +20,7 @@ const queryParams = new URLSearchParams({
 |-------------------|-------------------------------------|-------------------------------------------------------------------------------|
 | Acronyme          | CJS pour Common.js Modules          | ESM pour ES Modules (modules natifs à ECMAScript)                             |
 | Extensions NodeJS | *.js ou *.cjs                       | *.js ou *.mjs                                                                 |
-| Type package.json |                                     | `'module'`                                                                    |
+| Type package.json | `commonjs`                          | `module`                                                                      |
 | Export par défaut | `module.exports = <expr>;`          | `export default <expr>;`                                                      |
 | Export nommé      | `module.exports = {<id>}`           | `export {<id>};`                                                              |
 | Export nommé 2    | `module.exports = {<id>: <expr>}`   |                                                                               |
