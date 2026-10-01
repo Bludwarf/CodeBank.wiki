@@ -19,7 +19,7 @@ const queryParams = new URLSearchParams({
 |                   | NodeJS                              | [Mozilla](https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Modules) |
 |-------------------|-------------------------------------|-------------------------------------------------------------------------------|
 | Acronyme          | CJS pour Common.js Modules          | ESM pour ES Modules (modules natifs à ECMAScript)                             |
-| Extensions NodeJS | *.js ou *.cjs                       | *.mjs                                                                         |
+| Extensions NodeJS | *.js ou *.cjs                       | *.js ou *.mjs                                                                 |
 | Type package.json |                                     | `'module'`                                                                    |
 | Export par défaut | `module.exports = <expr>;`          | `export default <expr>;`                                                      |
 | Export nommé      | `module.exports = {<id>}`           | `export {<id>};`                                                              |
