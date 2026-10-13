@@ -280,3 +280,29 @@ Pour choisir rapidement :
 - Donnée qui doit survivre à un refresh ou être partageable → `data` de route, `resolve`, params/queryParams.
 - Donnée volatile, sensible ou complexe (objet non sérialisable en URL) transmise entre deux vues dans la même session → `state` de navigation ou service partagé.
 - Donnée qui doit être prête avant l'affichage du composant → `resolve`.
+
+# Interpolation de propriétés standards
+
+Exemple : 
+
+```html
+<a data-target="{{maVariable}}" />
+```
+
+Devient ceci dans le navigateur : 
+
+```html
+<a target="..." />
+```
+
+On doit donc plutôt utiliser cette forme, sans interpolation, mais avec binding : 
+
+```html
+<a attr.data-target="{{maVariable}}" />
+```
+
+ou (mieux côté IntelliJ, car aucun avertissement) :
+
+```html
+<a [attr.data-target]="maVariable" />
+```
