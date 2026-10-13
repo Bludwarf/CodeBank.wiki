@@ -281,7 +281,9 @@ Pour choisir rapidement :
 - Donnée volatile, sensible ou complexe (objet non sérialisable en URL) transmise entre deux vues dans la même session → `state` de navigation ou service partagé.
 - Donnée qui doit être prête avant l'affichage du composant → `resolve`.
 
-# Interpolation de propriétés standards
+# Interpolation de propriétés `data-x`
+
+Se produit quand `data-x` est utilisé avec interpolation et que `x` correspond à une propriété HTML connue.
 
 Exemple : 
 
@@ -306,3 +308,5 @@ ou passer par un binding (mieux dans IntelliJ, car aucun avertissement) :
 ```html
 <a [attr.data-target]="maVariable" />
 ```
+
+[Source](https://stackoverflow.com/a/40203518/1655155)
