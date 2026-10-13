@@ -295,13 +295,13 @@ Devient ceci dans le navigateur :
 <a target="..." />
 ```
 
-On doit donc plutôt utiliser cette forme, sans interpolation, mais avec binding : 
+Pour corriger, il faut ajouter un préfixe `attr.` : 
 
 ```html
 <a attr.data-target="{{maVariable}}" />
 ```
 
-ou (mieux côté IntelliJ, car aucun avertissement) :
+ou passer par un binding (mieux dans IntelliJ, car aucun avertissement) :
 
 ```html
 <a [attr.data-target]="maVariable" />
