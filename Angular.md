@@ -310,3 +310,17 @@ ou passer par un binding (mieux dans IntelliJ, car aucun avertissement) :
 ```
 
 [Source](https://stackoverflow.com/a/40203518/1655155)
+
+# Input non bindé
+
+Ne marche pas :
+```html
+<input type="checkbox" [ngModel]="checked" />
+```
+
+Marche : 
+```html
+<input type="checkbox" [ngModel]="checked" name="myInput" />
+```
+
+[Source](https://stackoverflow.com/a/40462057/1655155)
