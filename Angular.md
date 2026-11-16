@@ -313,12 +313,12 @@ ou passer par un binding (mieux dans IntelliJ, car aucun avertissement) :
 
 # Input non bindé
 
-Ne marche pas :
+❌ Ne marche pas :
 ```html
 <input type="checkbox" [ngModel]="checked" />
 ```
 
-Marche : 
+✅ Marche : 
 ```html
 <input type="checkbox" [ngModel]="checked" name="myInput" />
 ```
