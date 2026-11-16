@@ -117,3 +117,12 @@ export function fetchAssetFile(assetPath) {
     return fetch(`${document.baseURI}assets/${assetPath}`)
 }
 ```
+
+# Redirection
+
+Attention avant d'ouvrir une popup a bien penser au `baseURI` (surtout dans GitHub Pages).
+
+- ✅ Complet avec baseURI : `${document.baseURI}dossier/fichier`
+- ✅ Relatif : `fichier`
+- ✅ Relatif : `../autre-dossier/fichier`
+- ❌ Absolu : `/dossier/fichier`
