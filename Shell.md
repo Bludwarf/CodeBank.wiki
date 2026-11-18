@@ -23,8 +23,11 @@ user=$(whoami)
 RETOUR=$?
 VAR=${!VARNAME} # Déclaration de variable avec un nom dynamique
 ESCAPED_MULTILINE="${MULTILINE//$'\n'/\\n}" # Échappement des sauts de ligne contenu dans une variable (uniquement le premier si / au lieu de //)
+
+"${1:?Erreur: le 1er paramètre est obligatoire}"
 "${*: -1}" # Dernier argument
 ${*%${!#}} # Tous les arguments sauf le dernier
+
 versionWithoutSnapshot="${version%%-SNAPSHOT}" # Suppression de suffixe
 ```
 
