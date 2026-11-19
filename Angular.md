@@ -324,3 +324,24 @@ ou passer par un binding (mieux dans IntelliJ, car aucun avertissement) :
 ```
 
 [Source](https://stackoverflow.com/a/40462057/1655155)
+
+# Séparation des services
+
+## Repository / Data Service (accès aux données externes)
+
+* **Stateless** (ou presque) : ne garde pas d'état métier, juste un accès
+* Communique avec l'extérieur (HTTP, Storage API, IndexedDB...)
+* Retourne des Observable ou Promise représentant une **opération asynchrone à chaque appel**
+* Peut être appelé plusieurs fois, chaque appel va chercher/pousser la donnée
+* `providedIn: 'root'` (sigleton global)
+* Nom alternatifs courants : DataService, ApiService, Gateway, Client
+
+## Store / State Service (gestion d'état en mémoire interne)
+
+* **Stateful** : maintient une valeur courante dans le temps
+* **Single source of truth**
+* Pas de communication externe directe (ou alors délègue à un Repository)
+* Expose des Observable qui **émettent à chaque changement d'état** (comme un flux continu)
+* Un seul "point de vérité" partagé entre plusieurs abonnés
+* Scope limité (fourni au niveau d'un composant/module)
+* Noms alternatifs courants : Store, StateService, FacadeService (si combine plusieurs stores)
