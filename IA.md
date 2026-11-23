@@ -50,3 +50,5 @@ await server.server.sendLoggingMessage({
             data: { message: "Résolution de catégorie"},
         });
 ```
+
+Sinon, log sur stderr (pour serveur "stdio") : https://ts.sdk.modelcontextprotocol.io/v2/servers/logging-progress-cancellation
