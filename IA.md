@@ -34,21 +34,4 @@ npx @modelcontextprotocol/inspector npx tsx src/index.ts
 
 Envoie de message de log : 
 
-```typescript
-const server = new McpServer(
-        {
-            name: "mcp-server",
-            version: "0.1.0",
-        }, {
-            capabilities: {
-                logging: {}
-            }
-        });
-await server.server.sendLoggingMessage({
-            level: "debug",       // debug | info | notice | warning | error | critical | alert | emergency
-            logger: "mcp-server",
-            data: { message: "Résolution de catégorie"},
-        });
-```
-
-Sinon, log sur stderr (pour serveur "stdio") : https://ts.sdk.modelcontextprotocol.io/v2/servers/logging-progress-cancellation
+Log sur stderr (pour serveur "stdio") car `sendLoggingMessage` et capability associée déprécié : https://ts.sdk.modelcontextprotocol.io/v2/servers/logging-progress-cancellation
