@@ -24,3 +24,29 @@ npx skills add aarondpn/redmine-cli
 
 - [Spécialisez vos Agents avec les Skills](https://www.youtube.com/watch?v=MJopGwDS4d8)
 
+# MCP
+
+Inspecter un serveur MCP : 
+
+```shell
+npx @modelcontextprotocol/inspector npx tsx src/index.ts
+```
+
+Envoie de message de log : 
+
+```typescript
+const server = new McpServer(
+        {
+            name: "mcp-server",
+            version: "0.1.0",
+        }, {
+            capabilities: {
+                logging: {}
+            }
+        });
+await server.server.sendLoggingMessage({
+            level: "debug",       // debug | info | notice | warning | error | critical | alert | emergency
+            logger: "mcp-server",
+            data: { message: "Résolution de catégorie"},
+        });
+```
