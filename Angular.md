@@ -267,7 +267,7 @@ La solution consiste donc à supprimer la dépendance dans le dossier `node_modu
 
 \* Colonne "Liée au routeur" :
 
-- ✅ : **Ancrées à l'URL/la config de route** (`data`, `resolve`, `params`, `withComponentInputBinding`)
+- ✅ : **Ancrées à l'URL/la config de route** (`data`, `resolve`, `params`, `withComponentInputBinding`) => attention, si on veut recalculer les resolvers, on doit utiliser `runGuardsAndResolvers` (exemple: `runGuardsAndResolvers: 'paramsOrQueryParamsChange',`).
 - ✅ : Deep-link / Refresh OK : cette donnée est reconstructible depuis l'URL seule.
 - ✅ : **Recalculées à l'identique** à chaque activation, peu importe comment on est arrivé.
 - ❌ : **Ancrées à l'événement de transition** (`state`, service partagé)
