@@ -345,3 +345,20 @@ ou passer par un binding (mieux dans IntelliJ, car aucun avertissement) :
 * Un seul "point de vérité" partagé entre plusieurs abonnés
 * Scope limité (fourni au niveau d'un composant/module)
 * Noms alternatifs courants : Store, StateService, FacadeService (si combine plusieurs stores)
+
+# Router Link
+
+Éviter : 
+
+```html
+<a routerLink="{{ variable }}">{{ discId }}</a>
+```
+
+Préférer :
+
+```html
+<a [routerLink]="['.', variable]">{{ discId }}</a>
+```
+
+- Les éléments suivants le 1er sont automatiquement URL-encodés
+- Le 1er élément peut contenir un chemin avec des `/` (comme '/', './' ou '../') et n'est donc pas encodé
